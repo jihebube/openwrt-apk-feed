@@ -22,30 +22,40 @@ the opkg era, built and signed automatically by GitHub Actions.
    apk update
    ```
 
-3. 安装插件：
+3. 安装插件（示例）：
 
    ```sh
-   apk add luci-app-openclash
+   apk add luci-app-smartdns
    ```
 
 公钥同时放在仓库的 `keys/jihe-feed.pem`，签名私钥只存在于 GitHub Actions 的加密 secret 中，不进仓库。
 
-## 当前批次（验证中）
+## 已发布（首批验证，Pages 地址 `/25.12/x86_64/packages.adb`）
 
-- luci-app-openclash（下一批：依赖 ruby 链要编 rust，CI 冷构建耗时长，单独处理）
 - luci-app-tailscale-community
-- luci-app-frpc
+- luci-app-frpc（注意：官方源已有同名包且版本更高，apk 会优先选官方版；下一批会从本源自建清单剔除重复）
 - luci-app-socat
 - luci-app-syncthing
 - luci-app-smartdns
+- 以及上述包自动带出的中文/多语言 i18n 包
 
-> 首批用于验证构建、签名和发布链路；后续会按 Kwrt 25.12 目录逐个分档扩充（代理/DNS/下载/NAS/网络工具等）。
+首批验证：2026-12-26 用临时 key + repositories-file（不改路由器配置）在 25.12.7 路由器上执行
+`apk update` / `apk search` / `apk add --simulate`，签名索引被接受，依赖链（syncthing/frpc/smartdns 等）可解析。
+
+## 待处理 / 下一批
+
+- luci-app-openclash：依赖 ruby → 需要先编 rustc 1.96（host，含 LLVM），首次 CI 冷构建超过 100 分钟，暂缓；
+  需加构建缓存或单独跑一次后缓存产物。
+- luci-app-adguardhome：从 op-packages 拷入的目录带 15 个 quilt patches 与自包含源码冲突，构建失败，已从首批移除；
+  下一批改找上游干净源码。
+- 后续按 Kwrt 25.12 目录分档扩充（代理/DNS/下载/NAS/网络工具等），并剔除官方源已有的重复包。
 
 ## 构建与发布
 
-- 工作流：`.github/workflows/build.yml`，使用 `openwrt/gh-action-sdk` + `openwrt/sdk:x86_64-25.12.7`
+- 工作流：`.github/workflows/build.yml`，使用 `openwrt/gh-action-sdk@v11` + `openwrt/sdk:x86_64-25.12.7`
 - 产出：`bin/packages/x86_64/jihe/*.apk` 与签名的 `packages.adb`，发布到 GitHub Pages（`25.12/x86_64/`）
 - 手动触发：`Actions → Build apk feed → Run workflow`，可填写要编的包名列表
+- 注意：当前工作流每次运行只发布本次列表里的包（整批替换 Pages 内容）；扩充批次时请把要保留的包全部写进列表
 - 环境要求：Actions secret `APK_PRIVATE_KEY`（P-256 EC 私钥 PEM，对应 `keys/jihe-feed.pem`）
 
 ## 来源与许可
