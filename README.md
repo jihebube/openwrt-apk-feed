@@ -32,7 +32,7 @@ the opkg era, built and signed automatically by GitHub Actions.
 
 ## 当前批次（验证中）
 
-- luci-app-openclash
+- luci-app-openclash（下一批：依赖 ruby 链要编 rust，CI 冷构建耗时长，单独处理）
 - luci-app-tailscale-community
 - luci-app-frpc
 - luci-app-socat
