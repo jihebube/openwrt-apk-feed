@@ -1,0 +1,13 @@
+# secrets / local build
+.secrets/
+private-key.pem
+public-key.pem
+*.log
+
+# build outputs
+bin/
+build_dir/
+staging_dir/
+tmp/
+logs/
+site/

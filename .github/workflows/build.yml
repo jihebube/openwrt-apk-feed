@@ -1,0 +1,72 @@
+name: Build apk feed
+
+on:
+  workflow_dispatch:
+    inputs:
+      packages:
+        description: "Space separated package names to build (default: first batch)"
+        type: string
+        default: "luci-app-openclash luci-app-tailscale-community luci-app-frpc luci-app-socat luci-app-adguardhome luci-app-syncthing luci-app-smartdns"
+  push:
+    branches: [main]
+    paths-ignore:
+      - "README.md"
+      - "NOTICE.md"
+      - "docs/**"
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build packages (x86_64-25.12.7)
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build with OpenWrt SDK
+        uses: openwrt/gh-action-sdk@v11
+        env:
+          ARCH: x86_64-25.12.7
+          FEED_DIR: ${{ github.workspace }}/feed
+          FEEDNAME: jihe
+          PACKAGES: ${{ github.event_name == 'workflow_dispatch' && inputs.packages || 'luci-app-openclash luci-app-tailscale-community luci-app-frpc luci-app-socat luci-app-adguardhome luci-app-syncthing luci-app-smartdns' }}
+          INDEX: "1"
+          PRIVATE_KEY: ${{ secrets.APK_PRIVATE_KEY }}
+          V: s
+
+      - name: Collect feed files
+        run: |
+          set -euo pipefail
+          SRC="bin/packages/x86_64/jihe"
+          echo "== built files =="
+          ls -la "$SRC"
+          mkdir -p site/25.12/x86_64 site/keys
+          cp -v "$SRC"/*.apk site/25.12/x86_64/
+          cp -v "$SRC"/packages.adb site/25.12/x86_64/
+          [ -f "$SRC/index.json" ] && cp -v "$SRC/index.json" site/25.12/x86_64/
+          cp -v keys/jihe-feed.pem site/keys/
+          (cd site/25.12/x86_64 && sha256sum *.apk packages.adb > SHA256SUMS)
+          echo "== site =="; find site -type f -maxdepth 4
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
