@@ -11,7 +11,6 @@ against the official OpenWrt 25.12.7 SDK. Each package keeps its own upstream li
 | luci-app-tailscale-community | https://github.com/Tokisaki-Galaxy/luci-app-tailscale-community | see package files |
 | luci-app-frpc | https://github.com/kiddin9/op-packages (feed recipe); upstream LuCI app | see package files |
 | luci-app-socat | https://github.com/kiddin9/op-packages (feed recipe); upstream LuCI app | see package files |
-| luci-app-adguardhome | https://github.com/AdguardTeam/AdGuardHome (LuCI app by upstream community) | GPL-2.0 / GPL-3.0 per upstream files |
 | luci-app-syncthing | https://github.com/kiddin9/op-packages (feed recipe); upstream LuCI app | see package files |
 | luci-app-smartdns | https://github.com/pymumu/smartdns | GPL-3.0-or-later |
 

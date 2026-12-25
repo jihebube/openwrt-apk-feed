@@ -36,7 +36,6 @@ the opkg era, built and signed automatically by GitHub Actions.
 - luci-app-tailscale-community
 - luci-app-frpc
 - luci-app-socat
-- luci-app-adguardhome
 - luci-app-syncthing
 - luci-app-smartdns
 
