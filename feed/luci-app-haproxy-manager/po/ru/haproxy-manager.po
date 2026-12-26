@@ -1,0 +1,845 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Command failed with code %d."
+msgstr "Команда завершилась с кодом %d."
+
+msgid "%d configuration files"
+msgstr "%d файлов конфигурации"
+
+msgid "%d conflicts"
+msgstr "%d конфликтов"
+
+msgid "%d services"
+msgstr "%d сервисов"
+
+msgid "A restorable snapshot is created before migration and every apply."
+msgstr "Перед миграцией и каждым применением создаётся точка восстановления."
+
+msgid "Active listeners"
+msgstr "Активные слушатели"
+
+msgid "Add service"
+msgstr "Добавить сервис"
+
+msgid "Address"
+msgstr "Адрес"
+
+msgid "Applied"
+msgstr "Применено"
+
+msgid "Apply"
+msgstr "Применить"
+
+msgid "Apply changes"
+msgstr "Применить изменения"
+
+msgid "Apply raw config"
+msgstr "Применить конфиг"
+
+msgid "Apply raw configuration?"
+msgstr "Применить конфигурацию вручную?"
+
+msgid "Automatic"
+msgstr "Автоматически"
+
+msgid "Cancel"
+msgstr "Отмена"
+
+msgid "Check configuration"
+msgstr "Проверить конфигурацию"
+
+msgid "Config is valid"
+msgstr "Конфиг корректен"
+
+msgid "Configuration and firewall are ready."
+msgstr "Конфигурация и межсетевой экран готовы."
+
+msgid "Configuration is valid. Firewall conflicts: %d"
+msgstr "Конфигурация корректна. Конфликтов межсетевого экрана: %d"
+
+msgid "Configure shared Web entry ports, router access, and firewall automation."
+msgstr "Настройка общих Web-портов, доступа к роутеру и автоматизации межсетевого экрана."
+
+msgid "Conflict"
+msgstr "Конфликт"
+
+msgid "Contents"
+msgstr "Содержимое"
+
+msgid "Create recovery point"
+msgstr "Создать точку восстановления"
+
+msgid "Created"
+msgstr "Создана"
+
+msgid "Creates and updates only firewall rules owned by HAProxy Manager."
+msgstr "Создаёт и обновляет только правила межсетевого экрана, принадлежащие HAProxy Manager."
+
+msgid "Custom TCP"
+msgstr "Пользовательский TCP"
+
+msgid "Destination"
+msgstr "Назначение"
+
+msgid "Destination host"
+msgstr "Внутренний хост"
+
+msgid "Destination HTTP port"
+msgstr "Внутренний HTTP-порт"
+
+msgid "Destination HTTPS port"
+msgstr "Внутренний HTTPS-порт"
+
+msgid "Destination RDP port"
+msgstr "Внутренний RDP-порт"
+
+msgid "Destination SSH port"
+msgstr "Внутренний SSH-порт"
+
+msgid "Disable conflicting forwards during apply"
+msgstr "Отключать конфликтующие пробросы при применении"
+
+msgid "Domain"
+msgstr "Домен"
+
+msgid "Enable managed configuration"
+msgstr "Включить управляемую конфигурацию"
+
+msgid "Enabled"
+msgstr "Включено"
+
+msgid "Every Web service shares these public ports. SSH, Remote Desktop, and Custom TCP services use the ports configured on each service."
+msgstr "Все Web-сервисы используют эти общие внешние порты. SSH, удалённый рабочий стол и пользовательские TCP-сервисы используют порты из своих настроек."
+
+msgid "Existing port-forward conflicts"
+msgstr "Конфликты с существующими пробросами"
+
+msgid "Expert editor for /etc/haproxy.cfg."
+msgstr "Экспертный редактор /etc/haproxy.cfg."
+
+msgid "Filter services"
+msgstr "Фильтр сервисов"
+
+msgid "Firewall"
+msgstr "Межсетевой экран"
+
+msgid "Firewall automation"
+msgstr "Автоматизация межсетевого экрана"
+
+msgid "Firewall conflict detected."
+msgstr "Обнаружен конфликт межсетевого экрана."
+
+msgid "Generated routes can overwrite manual changes to this file."
+msgstr "Сгенерированные маршруты могут перезаписать ручные изменения этого файла."
+
+msgid "Grant access to LuCI HAProxy Manager"
+msgstr "Предоставить доступ к LuCI HAProxy Manager"
+
+msgid "HAProxy"
+msgstr "HAProxy"
+
+msgid "HAProxy service"
+msgstr "Служба HAProxy"
+
+msgid "HAProxy Services"
+msgstr "Сервисы HAProxy"
+
+msgid "HAProxy Settings"
+msgstr "Настройки HAProxy"
+
+msgid "HAProxy Status"
+msgstr "Статус HAProxy"
+
+msgid "HAProxy version"
+msgstr "Версия HAProxy"
+
+msgid "HAProxy, firewall, and LuCI settings will be restored from %s."
+msgstr "Настройки HAProxy, межсетевого экрана и LuCI будут восстановлены из точки %s."
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "HTTP only"
+msgstr "Только HTTP"
+
+msgid "HTTPS"
+msgstr "HTTPS"
+
+msgid "HTTPS only"
+msgstr "Только HTTPS"
+
+msgid "Keep LuCI on the LAN address"
+msgstr "Оставить LuCI на LAN-адресе"
+
+msgid "Latest"
+msgstr "Последняя"
+
+msgid "Legacy Web"
+msgstr "Устаревший Web"
+
+msgid "LuCI LAN address"
+msgstr "LAN-адрес LuCI"
+
+msgid "Managed"
+msgstr "Управляется"
+
+msgid "Manual"
+msgstr "Вручную"
+
+msgid "My service"
+msgstr "Мой сервис"
+
+msgid "No HAProxy or LuCI listeners detected."
+msgstr "Слушатели HAProxy или LuCI не обнаружены."
+
+msgid "No matching services"
+msgstr "Подходящих сервисов нет"
+
+msgid "No recovery points yet."
+msgstr "Точек восстановления пока нет."
+
+msgid "Not available"
+msgstr "Недоступно"
+
+msgid "Not set"
+msgstr "Не задано"
+
+msgid "Off"
+msgstr "Выкл"
+
+msgid "On"
+msgstr "Вкл"
+
+msgid "Open HAProxy ports on WAN automatically"
+msgstr "Автоматически открывать порты HAProxy на WAN"
+
+msgid "Open recovery"
+msgstr "Открыть восстановление"
+
+msgid "Pending"
+msgstr "Ожидает применения"
+
+msgid "Process"
+msgstr "Процесс"
+
+msgid "Protocol"
+msgstr "Протокол"
+
+msgid "Public endpoint"
+msgstr "Внешний адрес"
+
+msgid "Public HTTP port"
+msgstr "Внешний HTTP-порт"
+
+msgid "Public HTTPS port"
+msgstr "Внешний HTTPS-порт"
+
+msgid "Public RDP port"
+msgstr "Внешний RDP-порт"
+
+msgid "Public SSH port"
+msgstr "Внешний SSH-порт"
+
+msgid "Publish HTTP"
+msgstr "Публиковать HTTP"
+
+msgid "Publish HTTPS"
+msgstr "Публиковать HTTPS"
+
+msgid "Publish Web, SSH, Remote Desktop, and custom TCP services from one place."
+msgstr "Публикация Web, SSH, удалённого рабочего стола и пользовательских TCP-сервисов в одном месте."
+
+msgid "Raw Config"
+msgstr "Конфиг"
+
+msgid "Raw HAProxy Config"
+msgstr "Конфиг HAProxy"
+
+msgid "Raw HAProxy configuration"
+msgstr "Конфигурация HAProxy"
+
+msgid "Ready"
+msgstr "Готово"
+
+msgid "Recommended when HAProxy uses public ports 80 or 443. LuCI remains available from the local network."
+msgstr "Рекомендуется, когда HAProxy использует внешние порты 80 или 443. LuCI останется доступен из локальной сети."
+
+msgid "Recovery"
+msgstr "Восстановление"
+
+msgid "Recovery points"
+msgstr "Точки восстановления"
+
+msgid "Refresh"
+msgstr "Обновить"
+
+msgid "Remote Desktop"
+msgstr "Удалённый рабочий стол"
+
+msgid "Restore"
+msgstr "Восстановить"
+
+msgid "Restore configuration?"
+msgstr "Восстановить конфигурацию?"
+
+msgid "Restore HAProxy, firewall, and LuCI settings from a previous snapshot."
+msgstr "Восстановление настроек HAProxy, межсетевого экрана и LuCI из предыдущего снимка."
+
+msgid "Restored"
+msgstr "Восстановлено"
+
+msgid "Review firewall settings"
+msgstr "Проверить настройки межсетевого экрана"
+
+msgid "Router access"
+msgstr "Доступ к роутеру"
+
+msgid "Running"
+msgstr "Работает"
+
+msgid "Save and apply"
+msgstr "Сохранить и применить"
+
+msgid "Save settings"
+msgstr "Сохранить настройки"
+
+msgid "Service"
+msgstr "Сервис"
+
+msgid "Service health, active listeners, and recovery points."
+msgstr "Состояние службы, активные слушатели и точки восстановления."
+
+msgid "Service name"
+msgstr "Название сервиса"
+
+msgid "Service type"
+msgstr "Тип сервиса"
+
+msgid "Services"
+msgstr "Сервисы"
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "Settings saved"
+msgstr "Настройки сохранены"
+
+msgid "SSH"
+msgstr "SSH"
+
+msgid "Status"
+msgstr "Статус"
+
+msgid "Stop and show conflicts"
+msgstr "Остановиться и показать конфликты"
+
+msgid "Stopped"
+msgstr "Остановлен"
+
+msgid "TCP"
+msgstr "TCP"
+
+msgid "TCP port mappings"
+msgstr "Соответствия TCP-портов"
+
+msgid "The file will be validated and backed up before HAProxy restarts."
+msgstr "Перед перезапуском HAProxy файл будет проверен и сохранён в бэкап."
+
+msgid "Use the public:destination format, for example 8443:443."
+msgstr "Используйте формат внешний:внутренний, например 8443:443."
+
+msgid "Validate"
+msgstr "Проверить"
+
+msgid "WAN address"
+msgstr "WAN-адрес"
+
+msgid "WAN bind address"
+msgstr "Адрес привязки WAN"
+
+msgid "WAN firewall zone"
+msgstr "WAN-зона межсетевого экрана"
+
+msgid "Web"
+msgstr "Web"
+
+msgid "Web (HTTP + HTTPS)"
+msgstr "Web (HTTP + HTTPS)"
+
+msgid "Web entry ports"
+msgstr "Внешние Web-порты"
+msgid "Changes saved and applied."
+msgstr "Изменения сохранены и применены."
+
+msgid "Delete and apply"
+msgstr "Удалить и применить"
+
+msgid "Delete service?"
+msgstr "Удалить сервис?"
+
+msgid "Synchronize now"
+msgstr "Синхронизировать"
+
+msgid "The service will be removed from HAProxy and the firewall immediately."
+msgstr "Сервис будет немедленно удалён из HAProxy и межсетевого экрана."
+
+msgid "Unable to create a recovery point."
+msgstr "Не удалось создать точку восстановления."
+
+msgid "Automatic recovery"
+msgstr "Автоматическое восстановление"
+
+msgid "Disabled"
+msgstr "Отключено"
+
+msgid "Failed"
+msgstr "Не удалось"
+
+msgid "If HAProxy stops before a listener address exists, retry it after a network interface comes up and retain diagnostics for the seven latest incidents."
+msgstr "Если HAProxy остановился до появления адреса слушателя, повторить запуск после поднятия сетевого интерфейса и сохранить диагностику семи последних инцидентов."
+
+msgid "In progress"
+msgstr "Выполняется"
+
+msgid "Invalid configuration"
+msgstr "Некорректная конфигурация"
+
+msgid "Last recovery"
+msgstr "Последнее восстановление"
+
+msgid "No incidents recorded"
+msgstr "Срабатываний не зафиксировано"
+
+msgid "Recover HAProxy after networking becomes ready"
+msgstr "Автоматически запускать HAProxy после готовности сети"
+
+msgid "Recovered"
+msgstr "Восстановлено"
+
+msgid "Recovery point failed"
+msgstr "Не удалось создать точку восстановления"
+
+msgid "WAN network interface"
+msgstr "Сетевой интерфейс WAN"
+
+msgid "Close"
+msgstr "Закрыть"
+
+msgid "Configuration mode"
+msgstr "Режим конфигурации"
+
+msgid "Diagnostic report for %s."
+msgstr "Диагностический отчёт для %s."
+
+msgid "Enter an HTTP or HTTPS URL without spaces."
+msgstr "Введите HTTP- или HTTPS-адрес без пробелов."
+
+msgid "Failed, configuration restored"
+msgstr "Ошибка, конфигурация восстановлена"
+
+msgid "Failed, restore also failed"
+msgstr "Ошибка, восстановление также не удалось"
+
+msgid "Generated routes"
+msgstr "Сгенерированные маршруты"
+
+msgid "Incident diagnostics"
+msgstr "Диагностика инцидента"
+
+msgid "Not managed"
+msgstr "Не управляется"
+
+msgid "Raw configuration"
+msgstr "Пользовательская конфигурация"
+
+msgid "Reconciles generated listeners after WAN address changes, retries a stopped service, and retains diagnostics for the seven latest incidents. Raw configurations are never overwritten."
+msgstr "Синхронизирует сгенерированные слушатели после смены WAN-адреса, повторно запускает остановленную службу и хранит диагностику семи последних инцидентов. Пользовательские конфигурации никогда не перезаписываются."
+
+msgid "Recovery incidents"
+msgstr "Инциденты восстановления"
+
+msgid "Result"
+msgstr "Результат"
+
+msgid "Send recovery webhook notifications"
+msgstr "Отправлять webhook-уведомления о восстановлении"
+
+msgid "Sends only the incident identifier, result, action, interface, and reason. Configuration, addresses, and diagnostic logs are never included."
+msgstr "Отправляются только идентификатор инцидента, результат, действие, интерфейс и причина. Конфигурация, адреса и диагностические журналы никогда не передаются."
+
+msgid "The selected logical interface is monitored for address changes. In multi-WAN setups, select the interface that receives public connections."
+msgstr "Выбранный логический интерфейс отслеживается на предмет смены адреса. В конфигурациях с несколькими WAN выберите интерфейс, принимающий публичные подключения."
+
+msgid "The seven latest automatic recovery reports are retained on the router."
+msgstr "На маршрутизаторе хранятся семь последних отчётов автоматического восстановления."
+
+msgid "Trigger"
+msgstr "Событие"
+
+msgid "View"
+msgstr "Просмотреть"
+
+msgid "WAN address reconciled"
+msgstr "WAN-адрес синхронизирован"
+
+msgid "WAN address unavailable"
+msgstr "WAN-адрес недоступен"
+
+msgid "Webhook URL"
+msgstr "URL webhook"
+msgid "Generated configuration is invalid"
+msgstr "Сгенерированная конфигурация недействительна"
+
+msgid "Configuration installation failed"
+msgstr "Не удалось установить конфигурацию"
+msgid "Actions"
+msgstr "Действия"
+
+msgid "Active configuration"
+msgstr "Активная конфигурация"
+
+msgid "Apply configuration draft?"
+msgstr "Применить черновик конфигурации?"
+
+msgid "Configuration view"
+msgstr "Вид конфигурации"
+
+msgid "Could not read the HAProxy configuration revision."
+msgstr "Не удалось прочитать ревизию конфигурации HAProxy."
+
+msgid "Custom rule"
+msgstr "Особое правило"
+
+msgid "Default route"
+msgstr "Маршрут по умолчанию"
+
+msgid "Destination port"
+msgstr "Порт назначения"
+
+msgid "Details"
+msgstr "Подробнее"
+
+msgid "Discard draft"
+msgstr "Отменить черновик"
+
+msgid "Domains"
+msgstr "Домены"
+
+msgid "Edit"
+msgstr "Изменить"
+
+msgid "Enter a new domain and a valid destination, then select at least one frontend."
+msgstr "Укажите новый домен, действительный адрес назначения и хотя бы один входящий интерфейс HAProxy."
+
+msgid "Enter a valid destination host and port."
+msgstr "Укажите действительный хост и порт назначения."
+
+msgid "Enter one or more domain names separated by spaces."
+msgstr "Укажите один или несколько доменов через пробел."
+
+msgid "Traffic"
+msgstr "Трафик"
+
+msgid "System log unavailable"
+msgstr "Системный журнал недоступен"
+
+msgid "TCP connections"
+msgstr "TCP-подключения"
+
+msgid "HTTP requests"
+msgstr "HTTP-запросы"
+
+msgid "HTTP 5xx"
+msgstr "Ответы HTTP 5xx"
+
+msgid "Last 500 system log messages"
+msgstr "Последние 500 сообщений системного журнала"
+
+msgid "No recognized traffic records in this sample."
+msgstr "В этой выборке нет распознанных записей о трафике."
+
+msgid "Use generated routes"
+msgstr "Перейти на маршруты UCI"
+
+msgid "Use generated routes?"
+msgstr "Перейти на маршруты UCI?"
+
+msgid "Edit UCI routes"
+msgstr "Настроить маршруты UCI"
+
+msgid "Add or enable a UCI route before switching."
+msgstr "Сначала добавьте или включите маршрут UCI."
+
+msgid "This enables managed configuration, replaces the active file with saved UCI routes and restarts HAProxy. A recovery point is created first."
+msgstr "Менеджер включит управление через UCI, заменит текущий файл сохранёнными маршрутами и перезапустит HAProxy. Перед заменой будет создана точка восстановления."
+
+msgid "UCI routes saved. The active file is unchanged."
+msgstr "Маршруты UCI сохранены. Действующий файл не изменён."
+
+msgid "Only the saved UCI route will be removed."
+msgstr "Удалится только сохранённый маршрут UCI."
+
+msgid "Not applied"
+msgstr "Не применено"
+
+msgid "Replace configuration"
+msgstr "Заменить конфигурацию"
+
+msgid "Frontend"
+msgstr "Входящий интерфейс HAProxy"
+
+msgid "HAProxy configuration changed while loading. Reload the page."
+msgstr "Конфигурация HAProxy изменилась во время загрузки. Обновите страницу."
+
+msgid "HAProxy draft is too large."
+msgstr "Черновик HAProxy слишком большой."
+
+msgid "HTTPS / SNI"
+msgstr "HTTPS / SNI"
+
+msgid "No services found in this configuration."
+msgstr "В этой конфигурации не найдено служб."
+
+msgid "Reject"
+msgstr "Отклонить"
+
+msgid "Review and apply"
+msgstr "Проверить и применить"
+
+msgid "Save to draft"
+msgstr "Сохранить в черновик"
+
+msgid "Select a device or enter a host"
+msgstr "Выберите устройство или введите хост"
+
+msgid "Settings saved."
+msgstr "Настройки сохранены."
+
+msgid "This domain already has a route on the selected frontend."
+msgstr "На выбранном входящем интерфейсе уже есть маршрут для этого домена."
+
+msgid "Unapplied draft"
+msgstr "Черновик не применён"
+
+msgid "Whitespace or line endings changed."
+msgstr "Изменились пробелы или окончания строк."
+msgid "Algorithm"
+msgstr "Алгоритм"
+
+msgid "Backend pool"
+msgstr "Пул серверов"
+
+msgid "Backend pools"
+msgstr "Пулы серверов"
+
+msgid "Change backend pool"
+msgstr "Сменить пул"
+
+msgid "Conditions (ACLs)"
+msgstr "Условия (ACL)"
+
+msgid "Configuration section"
+msgstr "Секция конфига"
+
+msgid "Default"
+msgstr "По умолчанию"
+
+msgid "Enter a valid destination host, port and weight."
+msgstr "Укажите действительный хост, порт и вес."
+
+msgid "Find a domain, rule or server"
+msgstr "Поиск по домену, правилу или серверу"
+
+msgid "Frontends and listeners"
+msgstr "Входы и слушатели"
+
+msgid "Health check (server option)"
+msgstr "Проверять доступность этого сервера"
+
+msgid "Line"
+msgstr "Строка"
+
+msgid "Listeners"
+msgstr "Входящие адреса"
+
+msgid "Load balancing"
+msgstr "Балансировка нагрузки"
+
+msgid "Mode"
+msgstr "Режим"
+
+msgid "No matching configuration sections."
+msgstr "Подходящих секций нет."
+
+msgid "Open backend pool"
+msgstr "Открыть пул"
+
+msgid "Other sections"
+msgstr "Другие секции"
+
+msgid "Referenced by"
+msgstr "Используется в правилах"
+
+msgid "Routing"
+msgstr "Маршрутизация"
+
+msgid "Rules in configuration order"
+msgstr "Правила в порядке конфига"
+
+msgid "Section source"
+msgstr "Исходник секции"
+
+msgid "Server options"
+msgstr "Параметры сервера"
+
+msgid "Servers"
+msgstr "Серверы"
+
+msgid "The selected change cannot be applied to this section."
+msgstr "Это изменение нельзя применить к данной секции."
+
+msgid "Visual editing is disabled for conditional configuration."
+msgstr "Визуальное редактирование конфига с условными блоками отключено."
+
+msgid "Weight"
+msgstr "Вес"
+
+msgid "Add server"
+msgstr "Добавить сервер"
+
+msgid "Edit condition"
+msgstr "Изменить условие"
+
+msgid "Enter a unique server name and a valid destination."
+msgstr "Укажите уникальное имя сервера и действительный адрес назначения."
+
+msgid "Enter valid match values separated by spaces."
+msgstr "Укажите допустимые значения через пробел."
+
+msgid "Match values"
+msgstr "Значения для сравнения"
+
+msgid "Server name"
+msgstr "Имя сервера"
+
+msgid "All routes"
+msgstr "Все маршруты"
+
+msgid "No servers configured."
+msgstr "Нет настроенных серверов."
+
+msgid "Overview"
+msgstr "Обзор"
+
+msgid "An existing bind cannot be checked for conflicts."
+msgstr "Не удалось проверить конфликт с существующим слушателем."
+
+msgid "Domain, address or name"
+msgstr "Домен, адрес или имя"
+
+msgid "Enter a local IP address and a port from 1 to 65535."
+msgstr "Укажите локальный IP-адрес и порт от 1 до 65535."
+
+msgid "Enter a unique service name."
+msgstr "Укажите уникальное имя сервиса."
+
+msgid "Listen on"
+msgstr "Приём соединений"
+
+msgid "Local IP address"
+msgstr "Локальный IP-адрес"
+
+msgid "No compatible web frontend."
+msgstr "Нет подходящего веб-входа."
+
+msgid "Port"
+msgstr "Порт"
+
+msgid "TCP port"
+msgstr "TCP-порт"
+
+msgid "This port is already in use in the configuration."
+msgstr "Этот порт уже занят в конфигурации."
+
+msgid "Web domain"
+msgstr "Веб-домен"
+
+msgid "Choose a UTF-8 text configuration file."
+msgstr "Выберите текстовый конфиг в кодировке UTF-8."
+
+msgid "Choose a non-empty configuration file smaller than 256 KiB."
+msgstr "Выберите непустой конфиг размером меньше 256 КиБ."
+
+msgid "Configuration file"
+msgstr "Файл конфигурации"
+
+msgid "Defaults"
+msgstr "Параметры по умолчанию"
+
+msgid "Directive"
+msgstr "Директива"
+
+msgid "Display name"
+msgstr "Название в интерфейсе"
+
+msgid "Download configuration"
+msgstr "Скачать конфиг"
+
+msgid "Enter a single-line name of up to 160 characters."
+msgstr "Введите название в одну строку, не длиннее 160 символов."
+
+msgid "Global settings"
+msgstr "Общие параметры"
+
+msgid "Import configuration"
+msgstr "Загрузить конфиг"
+
+msgid "Import opens a local draft. Only validate and apply files you trust."
+msgstr "Файл откроется в локальном черновике. Проверяйте и применяйте только файлы из доверенного источника."
+
+msgid "Import replaces your current draft, not the active file."
+msgstr "Импорт заменит текущий черновик. Рабочий конфиг не изменится."
+
+msgid "No HAProxy sections found."
+msgstr "В файле не найдены секции HAProxy."
+
+msgid "Open in Services"
+msgstr "Открыть в службах"
+
+msgid "Value"
+msgstr "Значение"
+
+msgid "All domains in this service"
+msgstr "Все домены этого сервиса"
+
+msgid "Also remove unused server pools"
+msgstr "Также удалить неиспользуемые пулы серверов"
+
+msgid "Delete"
+msgstr "Удалить"
+
+msgid "Keep pools"
+msgstr "Останутся пулы"
+
+msgid "Remove from draft"
+msgstr "Удалить в черновике"
+
+msgid "Remove pools"
+msgstr "Будут удалены пулы"
+
+msgid "Removing a route does not block the domain. Other rules or the default backend may still receive its traffic."
+msgstr "Удаление маршрута не блокирует домен. Запросы могут обработать другие правила или пул по умолчанию."
+
+msgid "Removed from draft"
+msgstr "Удалено в черновике"
+
+msgid "Undo removal"
+msgstr "Отменить удаление"
+
+msgid "Review changes"
+msgstr "Просмотр изменений"

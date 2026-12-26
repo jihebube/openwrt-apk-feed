@@ -1,0 +1,846 @@
+msgid ""
+msgstr ""
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Command failed with code %d."
+msgstr "명령이 코드 %d(으)로 종료되었습니다."
+
+msgid "%d configuration files"
+msgstr "설정 파일 %d개"
+
+msgid "%d conflicts"
+msgstr "충돌 %d개"
+
+msgid "%d services"
+msgstr "서비스 %d개"
+
+msgid "A restorable snapshot is created before migration and every apply."
+msgstr "마이그레이션 전과 변경 사항을 적용할 때마다 복원 지점을 만듭니다."
+
+msgid "Active listeners"
+msgstr "활성 리스너"
+
+msgid "Add service"
+msgstr "서비스 추가"
+
+msgid "Address"
+msgstr "주소"
+
+msgid "Applied"
+msgstr "적용됨"
+
+msgid "Apply"
+msgstr "적용"
+
+msgid "Apply changes"
+msgstr "변경 사항 적용"
+
+msgid "Apply raw config"
+msgstr "설정 적용"
+
+msgid "Apply raw configuration?"
+msgstr "수동 설정을 적용하시겠습니까?"
+
+msgid "Automatic"
+msgstr "자동"
+
+msgid "Cancel"
+msgstr "취소"
+
+msgid "Check configuration"
+msgstr "설정 확인"
+
+msgid "Config is valid"
+msgstr "설정이 유효합니다"
+
+msgid "Configuration and firewall are ready."
+msgstr "설정과 방화벽이 준비되었습니다."
+
+msgid "Configuration is valid. Firewall conflicts: %d"
+msgstr "설정이 유효합니다. 방화벽 충돌: %d"
+
+msgid "Configure shared Web entry ports, router access, and firewall automation."
+msgstr "공유 Web 포트, 라우터 접근 및 방화벽 자동화를 설정합니다."
+
+msgid "Conflict"
+msgstr "충돌"
+
+msgid "Contents"
+msgstr "내용"
+
+msgid "Create recovery point"
+msgstr "복원 지점 만들기"
+
+msgid "Created"
+msgstr "생성 시각"
+
+msgid "Creates and updates only firewall rules owned by HAProxy Manager."
+msgstr "HAProxy Manager가 소유한 방화벽 규칙만 생성하고 업데이트합니다."
+
+msgid "Custom TCP"
+msgstr "사용자 지정 TCP"
+
+msgid "Destination"
+msgstr "대상"
+
+msgid "Destination host"
+msgstr "대상 호스트"
+
+msgid "Destination HTTP port"
+msgstr "대상 HTTP 포트"
+
+msgid "Destination HTTPS port"
+msgstr "대상 HTTPS 포트"
+
+msgid "Destination RDP port"
+msgstr "대상 RDP 포트"
+
+msgid "Destination SSH port"
+msgstr "대상 SSH 포트"
+
+msgid "Disable conflicting forwards during apply"
+msgstr "적용 시 충돌하는 포트 포워딩 비활성화"
+
+msgid "Domain"
+msgstr "도메인"
+
+msgid "Enable managed configuration"
+msgstr "관리 설정 활성화"
+
+msgid "Enabled"
+msgstr "활성화"
+
+msgid "Every Web service shares these public ports. SSH, Remote Desktop, and Custom TCP services use the ports configured on each service."
+msgstr "모든 Web 서비스는 이 공개 포트를 공유합니다. SSH, 원격 데스크톱 및 사용자 지정 TCP 서비스는 각 서비스에 설정된 포트를 사용합니다."
+
+msgid "Existing port-forward conflicts"
+msgstr "기존 포트 포워딩 충돌"
+
+msgid "Expert editor for /etc/haproxy.cfg."
+msgstr "/etc/haproxy.cfg 고급 편집기입니다."
+
+msgid "Filter services"
+msgstr "서비스 필터"
+
+msgid "Firewall"
+msgstr "방화벽"
+
+msgid "Firewall automation"
+msgstr "방화벽 자동화"
+
+msgid "Firewall conflict detected."
+msgstr "방화벽 충돌이 감지되었습니다."
+
+msgid "Generated routes can overwrite manual changes to this file."
+msgstr "생성된 경로가 이 파일의 수동 변경 내용을 덮어쓸 수 있습니다."
+
+msgid "Grant access to LuCI HAProxy Manager"
+msgstr "LuCI HAProxy Manager에 대한 접근 권한 부여"
+
+msgid "HAProxy"
+msgstr "HAProxy"
+
+msgid "HAProxy service"
+msgstr "HAProxy 서비스"
+
+msgid "HAProxy Services"
+msgstr "HAProxy 서비스"
+
+msgid "HAProxy Settings"
+msgstr "HAProxy 설정"
+
+msgid "HAProxy Status"
+msgstr "HAProxy 상태"
+
+msgid "HAProxy version"
+msgstr "HAProxy 버전"
+
+msgid "HAProxy, firewall, and LuCI settings will be restored from %s."
+msgstr "HAProxy, 방화벽 및 LuCI 설정을 %s에서 복원합니다."
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "HTTP only"
+msgstr "HTTP만"
+
+msgid "HTTPS"
+msgstr "HTTPS"
+
+msgid "HTTPS only"
+msgstr "HTTPS만"
+
+msgid "Keep LuCI on the LAN address"
+msgstr "LuCI를 LAN 주소에 유지"
+
+msgid "Latest"
+msgstr "최신"
+
+msgid "Legacy Web"
+msgstr "기존 Web"
+
+msgid "LuCI LAN address"
+msgstr "LuCI LAN 주소"
+
+msgid "Managed"
+msgstr "관리됨"
+
+msgid "Manual"
+msgstr "수동"
+
+msgid "My service"
+msgstr "내 서비스"
+
+msgid "No HAProxy or LuCI listeners detected."
+msgstr "HAProxy 또는 LuCI 리스너가 감지되지 않았습니다."
+
+msgid "No matching services"
+msgstr "일치하는 서비스가 없습니다"
+
+msgid "No recovery points yet."
+msgstr "아직 복원 지점이 없습니다."
+
+msgid "Not available"
+msgstr "사용할 수 없음"
+
+msgid "Not set"
+msgstr "설정되지 않음"
+
+msgid "Off"
+msgstr "꺼짐"
+
+msgid "On"
+msgstr "켜짐"
+
+msgid "Open HAProxy ports on WAN automatically"
+msgstr "WAN에서 HAProxy 포트를 자동으로 열기"
+
+msgid "Open recovery"
+msgstr "복원 열기"
+
+msgid "Pending"
+msgstr "적용 대기"
+
+msgid "Process"
+msgstr "프로세스"
+
+msgid "Protocol"
+msgstr "프로토콜"
+
+msgid "Public endpoint"
+msgstr "공개 엔드포인트"
+
+msgid "Public HTTP port"
+msgstr "공개 HTTP 포트"
+
+msgid "Public HTTPS port"
+msgstr "공개 HTTPS 포트"
+
+msgid "Public RDP port"
+msgstr "공개 RDP 포트"
+
+msgid "Public SSH port"
+msgstr "공개 SSH 포트"
+
+msgid "Publish HTTP"
+msgstr "HTTP 공개"
+
+msgid "Publish HTTPS"
+msgstr "HTTPS 공개"
+
+msgid "Publish Web, SSH, Remote Desktop, and custom TCP services from one place."
+msgstr "Web, SSH, 원격 데스크톱 및 사용자 지정 TCP 서비스를 한 곳에서 공개합니다."
+
+msgid "Raw Config"
+msgstr "원시 설정"
+
+msgid "Raw HAProxy Config"
+msgstr "HAProxy 원시 설정"
+
+msgid "Raw HAProxy configuration"
+msgstr "HAProxy 원시 설정"
+
+msgid "Ready"
+msgstr "준비됨"
+
+msgid "Recommended when HAProxy uses public ports 80 or 443. LuCI remains available from the local network."
+msgstr "HAProxy가 공개 포트 80 또는 443을 사용할 때 권장합니다. LuCI는 로컬 네트워크에서 계속 사용할 수 있습니다."
+
+msgid "Recovery"
+msgstr "복원"
+
+msgid "Recovery points"
+msgstr "복원 지점"
+
+msgid "Refresh"
+msgstr "새로 고침"
+
+msgid "Remote Desktop"
+msgstr "원격 데스크톱"
+
+msgid "Restore"
+msgstr "복원"
+
+msgid "Restore configuration?"
+msgstr "설정을 복원하시겠습니까?"
+
+msgid "Restore HAProxy, firewall, and LuCI settings from a previous snapshot."
+msgstr "이전 스냅샷에서 HAProxy, 방화벽 및 LuCI 설정을 복원합니다."
+
+msgid "Restored"
+msgstr "복원됨"
+
+msgid "Review firewall settings"
+msgstr "방화벽 설정 검토"
+
+msgid "Router access"
+msgstr "라우터 접근"
+
+msgid "Running"
+msgstr "실행 중"
+
+msgid "Save and apply"
+msgstr "저장 후 적용"
+
+msgid "Save settings"
+msgstr "설정 저장"
+
+msgid "Service"
+msgstr "서비스"
+
+msgid "Service health, active listeners, and recovery points."
+msgstr "서비스 상태, 활성 리스너 및 복원 지점입니다."
+
+msgid "Service name"
+msgstr "서비스 이름"
+
+msgid "Service type"
+msgstr "서비스 유형"
+
+msgid "Services"
+msgstr "서비스"
+
+msgid "Settings"
+msgstr "설정"
+
+msgid "Settings saved"
+msgstr "설정이 저장되었습니다"
+
+msgid "SSH"
+msgstr "SSH"
+
+msgid "Status"
+msgstr "상태"
+
+msgid "Stop and show conflicts"
+msgstr "중지하고 충돌 표시"
+
+msgid "Stopped"
+msgstr "중지됨"
+
+msgid "TCP"
+msgstr "TCP"
+
+msgid "TCP port mappings"
+msgstr "TCP 포트 매핑"
+
+msgid "The file will be validated and backed up before HAProxy restarts."
+msgstr "HAProxy를 다시 시작하기 전에 파일을 검증하고 백업합니다."
+
+msgid "Use the public:destination format, for example 8443:443."
+msgstr "공개:대상 형식을 사용하십시오. 예: 8443:443"
+
+msgid "Validate"
+msgstr "검증"
+
+msgid "WAN address"
+msgstr "WAN 주소"
+
+msgid "WAN bind address"
+msgstr "WAN 바인드 주소"
+
+msgid "WAN firewall zone"
+msgstr "WAN 방화벽 영역"
+
+msgid "Web"
+msgstr "Web"
+
+msgid "Web (HTTP + HTTPS)"
+msgstr "Web (HTTP + HTTPS)"
+
+msgid "Web entry ports"
+msgstr "Web 공개 포트"
+msgid "Changes saved and applied."
+msgstr "변경 사항이 저장되고 적용되었습니다."
+
+msgid "Delete and apply"
+msgstr "삭제 후 적용"
+
+msgid "Delete service?"
+msgstr "서비스를 삭제하시겠습니까?"
+
+msgid "Synchronize now"
+msgstr "지금 동기화"
+
+msgid "The service will be removed from HAProxy and the firewall immediately."
+msgstr "서비스가 HAProxy와 방화벽에서 즉시 제거됩니다."
+
+msgid "Unable to create a recovery point."
+msgstr "복구 지점을 만들 수 없습니다."
+
+msgid "Automatic recovery"
+msgstr "자동 복구"
+
+msgid "Disabled"
+msgstr "비활성화"
+
+msgid "Failed"
+msgstr "실패"
+
+msgid "If HAProxy stops before a listener address exists, retry it after a network interface comes up and retain diagnostics for the seven latest incidents."
+msgstr "리스너 주소가 준비되기 전에 HAProxy가 중지되면 네트워크 인터페이스가 올라온 뒤 다시 시작하고 최근 7개 장애의 진단 정보를 보관합니다."
+
+msgid "In progress"
+msgstr "진행 중"
+
+msgid "Invalid configuration"
+msgstr "잘못된 구성"
+
+msgid "Last recovery"
+msgstr "마지막 복구"
+
+msgid "No incidents recorded"
+msgstr "기록된 장애 없음"
+
+msgid "Recover HAProxy after networking becomes ready"
+msgstr "네트워크 준비 후 HAProxy 복구"
+
+msgid "Recovered"
+msgstr "복구됨"
+
+msgid "Recovery point failed"
+msgstr "복구 지점 생성 실패"
+
+msgid "WAN network interface"
+msgstr "WAN 네트워크 인터페이스"
+
+msgid "Close"
+msgstr "닫기"
+
+msgid "Configuration mode"
+msgstr "구성 모드"
+
+msgid "Diagnostic report for %s."
+msgstr "%s 진단 보고서입니다."
+
+msgid "Enter an HTTP or HTTPS URL without spaces."
+msgstr "공백 없이 HTTP 또는 HTTPS URL을 입력하십시오."
+
+msgid "Failed, configuration restored"
+msgstr "실패하여 구성을 복원함"
+
+msgid "Failed, restore also failed"
+msgstr "실패했으며 복원도 실패함"
+
+msgid "Generated routes"
+msgstr "생성된 경로"
+
+msgid "Incident diagnostics"
+msgstr "장애 진단"
+
+msgid "Not managed"
+msgstr "관리되지 않음"
+
+msgid "Raw configuration"
+msgstr "수동 구성"
+
+msgid "Reconciles generated listeners after WAN address changes, retries a stopped service, and retains diagnostics for the seven latest incidents. Raw configurations are never overwritten."
+msgstr "WAN 주소 변경 후 생성된 리스너를 동기화하고 중지된 서비스를 다시 시작하며 최근 7개 장애의 진단을 보관합니다. 수동 구성은 절대 덮어쓰지 않습니다."
+
+msgid "Recovery incidents"
+msgstr "복구 장애"
+
+msgid "Result"
+msgstr "결과"
+
+msgid "Send recovery webhook notifications"
+msgstr "복구 웹훅 알림 보내기"
+
+msgid "Sends only the incident identifier, result, action, interface, and reason. Configuration, addresses, and diagnostic logs are never included."
+msgstr "장애 식별자, 결과, 작업, 인터페이스 및 원인만 전송합니다. 구성, 주소 및 진단 로그는 포함하지 않습니다."
+
+msgid "The selected logical interface is monitored for address changes. In multi-WAN setups, select the interface that receives public connections."
+msgstr "선택한 논리 인터페이스의 주소 변경을 감시합니다. 다중 WAN 구성에서는 외부 연결을 수신하는 인터페이스를 선택하십시오."
+
+msgid "The seven latest automatic recovery reports are retained on the router."
+msgstr "최근 7개의 자동 복구 보고서가 라우터에 보관됩니다."
+
+msgid "Trigger"
+msgstr "트리거"
+
+msgid "View"
+msgstr "보기"
+
+msgid "WAN address reconciled"
+msgstr "WAN 주소 동기화됨"
+
+msgid "WAN address unavailable"
+msgstr "WAN 주소를 사용할 수 없음"
+
+msgid "Webhook URL"
+msgstr "웹훅 URL"
+msgid "Generated configuration is invalid"
+msgstr "생성된 구성이 유효하지 않음"
+
+msgid "Configuration installation failed"
+msgstr "구성을 설치하지 못함"
+msgid "Actions"
+msgstr "작업"
+
+msgid "Active configuration"
+msgstr "활성 구성"
+
+msgid "Apply configuration draft?"
+msgstr "구성 초안을 적용하시겠습니까?"
+
+msgid "Configuration view"
+msgstr "구성 보기"
+
+msgid "Could not read the HAProxy configuration revision."
+msgstr "HAProxy 구성의 리비전을 읽을 수 없습니다."
+
+msgid "Custom rule"
+msgstr "사용자 지정 규칙"
+
+msgid "Default route"
+msgstr "기본 경로"
+
+msgid "Destination port"
+msgstr "대상 포트"
+
+msgid "Details"
+msgstr "상세 정보"
+
+msgid "Discard draft"
+msgstr "초안 버리기"
+
+msgid "Domains"
+msgstr "도메인"
+
+msgid "Edit"
+msgstr "편집"
+
+msgid "Enter a new domain and a valid destination, then select at least one frontend."
+msgstr "새 도메인과 유효한 대상을 입력한 후 프런트엔드를 하나 이상 선택하세요."
+
+msgid "Enter a valid destination host and port."
+msgstr "유효한 대상 호스트와 포트를 입력하세요."
+
+msgid "Enter one or more domain names separated by spaces."
+msgstr "하나 이상의 도메인을 공백으로 구분하여 입력하세요."
+
+msgid "Traffic"
+msgstr "트래픽"
+
+msgid "System log unavailable"
+msgstr "시스템 로그를 읽을 수 없습니다"
+
+msgid "TCP connections"
+msgstr "TCP 연결"
+
+msgid "HTTP requests"
+msgstr "HTTP 요청"
+
+msgid "HTTP 5xx"
+msgstr "HTTP 5xx 응답"
+
+msgid "Last 500 system log messages"
+msgstr "최근 시스템 로그 메시지 500개"
+
+msgid "No recognized traffic records in this sample."
+msgstr "이 범위에 인식된 트래픽 기록이 없습니다."
+
+msgid "Use generated routes"
+msgstr "생성된 경로 사용"
+
+msgid "Use generated routes?"
+msgstr "생성된 경로를 사용할까요?"
+
+msgid "Edit UCI routes"
+msgstr "UCI 경로 편집"
+
+msgid "Add or enable a UCI route before switching."
+msgstr "전환하기 전에 UCI 경로를 추가하거나 활성화하세요."
+
+msgid "This enables managed configuration, replaces the active file with saved UCI routes and restarts HAProxy. A recovery point is created first."
+msgstr "복구 지점을 만든 다음 UCI 관리를 활성화하고 현재 파일을 저장된 경로로 바꾼 후 HAProxy를 다시 시작합니다."
+
+msgid "UCI routes saved. The active file is unchanged."
+msgstr "UCI 경로가 저장되었습니다. 현재 파일은 변경되지 않았습니다."
+
+msgid "Only the saved UCI route will be removed."
+msgstr "저장된 UCI 경로만 삭제됩니다."
+
+msgid "Not applied"
+msgstr "적용되지 않음"
+
+msgid "Replace configuration"
+msgstr "설정 교체"
+
+msgid "Frontend"
+msgstr "프런트엔드"
+
+msgid "HAProxy configuration changed while loading. Reload the page."
+msgstr "불러오는 동안 HAProxy 구성이 변경되었습니다. 페이지를 새로고침하세요."
+
+msgid "HAProxy draft is too large."
+msgstr "HAProxy 초안이 너무 큽니다."
+
+msgid "HTTPS / SNI"
+msgstr "HTTPS / SNI"
+
+msgid "No services found in this configuration."
+msgstr "이 구성에서 서비스를 찾을 수 없습니다."
+
+msgid "Reject"
+msgstr "거부"
+
+msgid "Review and apply"
+msgstr "검토 및 적용"
+
+msgid "Save to draft"
+msgstr "초안에 저장"
+
+msgid "Select a device or enter a host"
+msgstr "장치를 선택하거나 호스트를 입력하세요"
+
+msgid "Settings saved."
+msgstr "설정이 저장되었습니다."
+
+msgid "This domain already has a route on the selected frontend."
+msgstr "선택한 프런트엔드에 이 도메인의 경로가 이미 있습니다."
+
+msgid "Unapplied draft"
+msgstr "적용하지 않은 초안"
+
+msgid "Whitespace or line endings changed."
+msgstr "공백 또는 줄 끝이 변경되었습니다."
+
+msgid "Add server"
+msgstr "서버 추가"
+
+msgid "Algorithm"
+msgstr "알고리즘"
+
+msgid "Backend pool"
+msgstr "백엔드 풀"
+
+msgid "Backend pools"
+msgstr "백엔드 풀 목록"
+
+msgid "Change backend pool"
+msgstr "백엔드 풀 변경"
+
+msgid "Conditions (ACLs)"
+msgstr "조건(ACL)"
+
+msgid "Configuration section"
+msgstr "설정 섹션"
+
+msgid "Default"
+msgstr "기본값"
+
+msgid "Edit condition"
+msgstr "조건 편집"
+
+msgid "Enter a unique server name and a valid destination."
+msgstr "고유한 서버 이름과 올바른 대상을 입력하세요."
+
+msgid "Enter a valid destination host, port and weight."
+msgstr "올바른 대상 호스트, 포트 및 가중치를 입력하세요."
+
+msgid "Enter valid match values separated by spaces."
+msgstr "올바른 일치 값을 공백으로 구분하여 입력하세요."
+
+msgid "Find a domain, rule or server"
+msgstr "도메인, 규칙 또는 서버 검색"
+
+msgid "Frontends and listeners"
+msgstr "프런트엔드와 리스너"
+
+msgid "Health check (server option)"
+msgstr "이 서버의 상태 확인"
+
+msgid "Line"
+msgstr "줄"
+
+msgid "Listeners"
+msgstr "수신 주소"
+
+msgid "Load balancing"
+msgstr "부하 분산"
+
+msgid "Match values"
+msgstr "일치 값"
+
+msgid "Mode"
+msgstr "모드"
+
+msgid "No matching configuration sections."
+msgstr "일치하는 설정 섹션이 없습니다."
+
+msgid "Open backend pool"
+msgstr "백엔드 풀 열기"
+
+msgid "Other sections"
+msgstr "기타 섹션"
+
+msgid "Referenced by"
+msgstr "참조하는 규칙"
+
+msgid "Routing"
+msgstr "라우팅"
+
+msgid "Rules in configuration order"
+msgstr "설정 순서의 규칙"
+
+msgid "Section source"
+msgstr "섹션 원본"
+
+msgid "Server name"
+msgstr "서버 이름"
+
+msgid "Server options"
+msgstr "서버 옵션"
+
+msgid "Servers"
+msgstr "서버"
+
+msgid "The selected change cannot be applied to this section."
+msgstr "선택한 변경을 이 섹션에 적용할 수 없습니다."
+
+msgid "Visual editing is disabled for conditional configuration."
+msgstr "조건부 설정에서는 시각 편집이 비활성화됩니다."
+
+msgid "Weight"
+msgstr "가중치"
+
+msgid "All routes"
+msgstr "모든 경로"
+
+msgid "No servers configured."
+msgstr "구성된 서버가 없습니다."
+
+msgid "Overview"
+msgstr "개요"
+
+msgid "An existing bind cannot be checked for conflicts."
+msgstr "기존 바인드와의 충돌을 확인할 수 없습니다."
+
+msgid "Domain, address or name"
+msgstr "도메인, 주소 또는 이름"
+
+msgid "Enter a local IP address and a port from 1 to 65535."
+msgstr "로컬 IP 주소와 1~65535 사이의 포트를 입력하세요."
+
+msgid "Enter a unique service name."
+msgstr "고유한 서비스 이름을 입력하세요."
+
+msgid "Listen on"
+msgstr "수신 주소"
+
+msgid "Local IP address"
+msgstr "로컬 IP 주소"
+
+msgid "No compatible web frontend."
+msgstr "호환되는 웹 프런트엔드가 없습니다."
+
+msgid "Port"
+msgstr "포트"
+
+msgid "TCP port"
+msgstr "TCP 포트"
+
+msgid "This port is already in use in the configuration."
+msgstr "설정에서 이미 사용 중인 포트입니다."
+
+msgid "Web domain"
+msgstr "웹 도메인"
+
+msgid "Choose a UTF-8 text configuration file."
+msgstr "UTF-8 텍스트 설정 파일을 선택하세요."
+
+msgid "Choose a non-empty configuration file smaller than 256 KiB."
+msgstr "256 KiB 미만의 비어 있지 않은 설정 파일을 선택하세요."
+
+msgid "Configuration file"
+msgstr "설정 파일"
+
+msgid "Defaults"
+msgstr "기본값"
+
+msgid "Directive"
+msgstr "지시문"
+
+msgid "Display name"
+msgstr "표시 이름"
+
+msgid "Download configuration"
+msgstr "설정 다운로드"
+
+msgid "Enter a single-line name of up to 160 characters."
+msgstr "160자 이하의 한 줄 이름을 입력하세요."
+
+msgid "Global settings"
+msgstr "전역 설정"
+
+msgid "Import configuration"
+msgstr "설정 가져오기"
+
+msgid "Import opens a local draft. Only validate and apply files you trust."
+msgstr "로컬 초안으로 엽니다. 신뢰할 수 있는 파일만 검증하고 적용하세요."
+
+msgid "Import replaces your current draft, not the active file."
+msgstr "현재 초안을 바꿉니다. 활성 파일은 변경되지 않습니다."
+
+msgid "No HAProxy sections found."
+msgstr "HAProxy 섹션을 찾을 수 없습니다."
+
+msgid "Open in Services"
+msgstr "서비스에서 열기"
+
+msgid "Value"
+msgstr "값"
+
+msgid "All domains in this service"
+msgstr "이 서비스의 모든 도메인"
+
+msgid "Also remove unused server pools"
+msgstr "사용하지 않는 서버 풀도 삭제"
+
+msgid "Delete"
+msgstr "삭제"
+
+msgid "Keep pools"
+msgstr "유지할 풀"
+
+msgid "Remove from draft"
+msgstr "초안에서 삭제"
+
+msgid "Remove pools"
+msgstr "삭제할 풀"
+
+msgid "Removing a route does not block the domain. Other rules or the default backend may still receive its traffic."
+msgstr "경로를 삭제해도 도메인이 차단되지는 않습니다. 다른 규칙이나 기본 백엔드가 트래픽을 받을 수 있습니다."
+
+msgid "Removed from draft"
+msgstr "초안에서 삭제됨"
+
+msgid "Undo removal"
+msgstr "삭제 취소"
+
+msgid "Review changes"
+msgstr "변경 사항 검토"
