@@ -6,7 +6,7 @@ on:
       packages:
         description: "Space separated package names to build (default: first batch)"
         type: string
-        default: "luci-app-tailscale-community luci-app-frpc luci-app-socat luci-app-syncthing luci-app-smartdns luci-app-wolplus luci-app-v2raya-nextgen luci-app-homeproxy luci-app-mosdns mosdns geo2txt luci-app-nikki nikki mihomo luci-app-ddns-go ddns-go luci-app-openlist2 openlist2 luci-app-vlmcsd vlmcsd luci-app-zerotier luci-app-openvpn-server luci-app-partexp luci-app-transmission transmission-web-control luci-app-passwall2 geoview tcping chinadns-ng cloudflared-next luci-app-cloudflared-next luci-app-diskman"
+        default: "luci-app-socat luci-app-syncthing luci-app-smartdns luci-app-wolplus luci-app-v2raya-nextgen luci-app-homeproxy luci-app-mosdns mosdns geo2txt luci-app-nikki nikki mihomo luci-app-ddns-go ddns-go luci-app-openlist2 openlist2 luci-app-vlmcsd vlmcsd luci-app-zerotier luci-app-openvpn-server luci-app-partexp transmission-web-control luci-app-passwall2 geoview tcping chinadns-ng cloudflared-next luci-app-cloudflared-next luci-app-diskman luci-app-rclone luci-app-frps luci-app-openvpn-client"
 
 permissions:
   contents: read
@@ -34,7 +34,7 @@ jobs:
           ARCH: x86_64-25.12.7
           FEED_DIR: ${{ github.workspace }}/feed
           FEEDNAME: jihe
-          PACKAGES: ${{ github.event_name == 'workflow_dispatch' && inputs.packages || 'luci-app-tailscale-community luci-app-frpc luci-app-socat luci-app-syncthing luci-app-smartdns luci-app-wolplus luci-app-v2raya-nextgen luci-app-homeproxy luci-app-mosdns mosdns geo2txt luci-app-nikki nikki mihomo luci-app-ddns-go ddns-go luci-app-openlist2 openlist2 luci-app-vlmcsd vlmcsd luci-app-zerotier luci-app-openvpn-server luci-app-partexp luci-app-transmission transmission-web-control luci-app-passwall2 geoview tcping chinadns-ng cloudflared-next luci-app-cloudflared-next luci-app-diskman' }}
+          PACKAGES: ${{ github.event_name == 'workflow_dispatch' && inputs.packages || 'luci-app-socat luci-app-syncthing luci-app-smartdns luci-app-wolplus luci-app-v2raya-nextgen luci-app-homeproxy luci-app-mosdns mosdns geo2txt luci-app-nikki nikki mihomo luci-app-ddns-go ddns-go luci-app-openlist2 openlist2 luci-app-vlmcsd vlmcsd luci-app-zerotier luci-app-openvpn-server luci-app-partexp transmission-web-control luci-app-passwall2 geoview tcping chinadns-ng cloudflared-next luci-app-cloudflared-next luci-app-diskman luci-app-rclone luci-app-frps luci-app-openvpn-client' }}
           INDEX: "1"
           PRIVATE_KEY: ${{ secrets.APK_PRIVATE_KEY }}
           NO_REFRESH_CHECK: "1"
