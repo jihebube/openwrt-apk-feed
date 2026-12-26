@@ -1,0 +1,23 @@
+name: test adguardhome
+on: workflow_dispatch
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build adguardhome only
+        uses: openwrt/gh-action-sdk@v11
+        env:
+          ARCH: x86_64-25.12.7
+          FEED_DIR: ${{ github.workspace }}/feed
+          FEEDNAME: jihe
+          PACKAGES: luci-app-adguardhome
+          INDEX: "0"
+          NO_REFRESH_CHECK: "1"
+          NO_SHFMT_CHECK: "1"
+          V: s
+      - name: Check outputs
+        if: always()
+        run: |
+          find bin -name '*.apk' -ls 2>/dev/null || true
+          ls -la logs 2>/dev/null | head || true
