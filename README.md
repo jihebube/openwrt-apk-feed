@@ -32,7 +32,7 @@ the opkg era, built and signed automatically by GitHub Actions.
 
 ## 已发布（2026-12-26，Pages 地址 `/25.12/x86_64/packages.adb`，索引约 27KB）
 
-当前 `packages.adb` 含 **32 个主包 + 183 个多语言 i18n 包 = 215 个 apk 文件**：
+当前 `packages.adb` 含 **36 个主包（24 个 luci-app 插件 + 12 个核心/组件）+ 205 个多语言 i18n 包 = 241 个 apk 文件**：
 
 代理 / 网络：
 - luci-app-passwall2（26.12.1-r217；默认只带 xray-core / sing-box 基础核心，可选 Haproxy/SS/SSR/V2ray-Plugin/Simple-Obfs 默认关闭）
@@ -46,6 +46,8 @@ the opkg era, built and signed automatically by GitHub Actions.
 - luci-app-socat
 - luci-app-tailscale-community、luci-app-frpc（官方源已有同名包；apk 会优先选官方版，后续清理）
 - luci-app-cloudflared-next + cloudflared-next 2026.12.2
+- luci-app-adguardhome（已去掉 op-packages 附带的 15 个不兼容 quilt patches，测试构建通过）
+- luci-app-rclone、luci-app-frps、luci-app-openvpn-client、luci-app-openvpn-plus、luci-app-samba4、luci-app-ipsec-server
 
 DNS / 下载 / 服务 / NAS：
 - luci-app-smartdns + luci-app-mosdns + mosdns 5.3.4-r23 + geo2txt 1.0.1-r2
@@ -58,17 +60,17 @@ DNS / 下载 / 服务 / NAS：
 - luci-app-diskman
 
 验证方式（临时 key + repositories-file，不改路由器正式配置，25.12.7 路由器）：
-- `apk update` 接受签名索引，合并索引 11813 个包
+- `apk update` 接受签名索引，合并索引 11839 个包
 - 各新增包 `apk search` 可见；`apk add --simulate` 对部分包验证通过（例如 cloudflared-next、openlist2、zerotier、homeproxy、syncthing、frpc、smartdns、mosdns、transmission-web-control）；部分包因路由器已预装/官方更高版本或自定义内核 kmod 版本差异，模拟表现与全新官方 25.12.7 系统不同（见下）。
 
 ## 已知问题 / 待处理
 
 - **luci-app-openclash**：依赖 ruby → 需要先编 rustc 1.96（host，含 LLVM），首次 CI 冷构建超过 100 分钟，尚未纳入；
   需要缓存构建产物或专用长任务镜像。
-- **luci-app-adguardhome**：op-packages 的目录带 15 个 quilt patches 与自包含源码冲突，尚未纳入；需要改找上游干净源码。
 - **内核 kmod 版本差异**：本仓库 Compile 环境是官方 SDK 的 6.12.122 内核，kmod 依赖走官方 kmods 源；使用者路由器的内核若为自编译配置（内核包版本哈希不同），依赖 kmod 的插件可能提示 kernel 版本冲突。标准官方 25.12.7 不受影响。
 - 重复包：luci-app-frpc、luci-app-transmission、luci-app-tailscale-community 官方源已有更新版本，建议下一批从本源自建列表剔除以节省构建时间。
-- 构建耗时：当前每次运行会全量重建依赖（无缓存），36 个包名规模约 75~100 分钟；后续需做增量/缓存发布。
+- 构建耗时：当前每次运行会全量重建依赖（无缓存）；含 samba4/ipsec-server/strongswan 等大型依赖时一次 2 小时 49 分（run 51956098180），仅普通包约 75~115 分钟；后续需做增量/缓存发布。
+- 官方源重复：luci-app-frpc / luci-app-transmission / luci-app-tailscale-community 已从自建清单移除；新加的 luci-app-frps / luci-app-samba4 / luci-app-adguardhome 实测官方源也有同名更新版（apk 会优先选官方版），后续可同样剔除。
 
 ## 构建与发布
 
