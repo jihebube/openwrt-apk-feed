@@ -7,12 +7,6 @@ on:
         description: "Space separated package names to build (default: first batch)"
         type: string
         default: "luci-app-tailscale-community luci-app-frpc luci-app-socat luci-app-syncthing luci-app-smartdns"
-  push:
-    branches: [main]
-    paths-ignore:
-      - "README.md"
-      - "NOTICE.md"
-      - "docs/**"
 
 permissions:
   contents: read
