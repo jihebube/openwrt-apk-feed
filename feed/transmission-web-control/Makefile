@@ -6,7 +6,6 @@ PKG_SOURCE_URL:=https://codeload.github.com/QuickBox/transmission-web-control/ta
 PKG_HASH:=7e33eaf1567d79c68072ebcaa2894f1fde9706776646235c863df75b03d161c3
 PKG_RELEASE:=4
 
-PKG_SOURCE_URL:=https://github.com/QuickBox/transmission-web-control
 
 PKG_LICENSE:=MIT
 PKG_LICENSE_FILES:=LICENSE
