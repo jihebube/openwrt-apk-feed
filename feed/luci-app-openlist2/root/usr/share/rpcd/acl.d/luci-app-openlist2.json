@@ -1,0 +1,27 @@
+{
+	"luci-app-openlist2": {
+		"description": "Read OpenList status and bounded logs; grant configuration and reset actions only to editors",
+		"read": {
+			"file": {
+				"/usr/libexec/openlist2-helper log-read": [ "exec" ]
+			},
+			"ubus": {
+				"service": [ "list" ],
+				"file": [ "exec" ]
+			}
+		},
+		"write": {
+			"file": {
+				"/usr/libexec/openlist2-helper log-clear": [ "exec" ],
+				"/usr/libexec/openlist2-helper password-reset": [ "exec" ]
+			},
+			"ubus": {
+				"file": [ "exec" ],
+				"uci": [ "get", "set", "add", "delete", "changes", "apply", "confirm", "revert", "order" ]
+			},
+			"uci": {
+				"openlist2": [ "read", "write" ]
+			}
+		}
+	}
+}
