@@ -6,7 +6,7 @@ on:
       packages:
         description: "Space separated package names to build (default: first batch)"
         type: string
-        default: "luci-app-tailscale-community luci-app-frpc luci-app-socat luci-app-syncthing luci-app-smartdns"
+        default: "luci-app-tailscale-community luci-app-frpc luci-app-socat luci-app-syncthing luci-app-smartdns luci-app-wolplus luci-app-v2raya-nextgen luci-app-homeproxy luci-app-mosdns mosdns geo2txt"
 
 permissions:
   contents: read
@@ -34,7 +34,7 @@ jobs:
           ARCH: x86_64-25.12.7
           FEED_DIR: ${{ github.workspace }}/feed
           FEEDNAME: jihe
-          PACKAGES: ${{ github.event_name == 'workflow_dispatch' && inputs.packages || 'luci-app-tailscale-community luci-app-frpc luci-app-socat luci-app-syncthing luci-app-smartdns' }}
+          PACKAGES: ${{ github.event_name == 'workflow_dispatch' && inputs.packages || 'luci-app-tailscale-community luci-app-frpc luci-app-socat luci-app-syncthing luci-app-smartdns luci-app-wolplus luci-app-v2raya-nextgen luci-app-homeproxy luci-app-mosdns mosdns geo2txt' }}
           INDEX: "1"
           PRIVATE_KEY: ${{ secrets.APK_PRIVATE_KEY }}
           V: s
