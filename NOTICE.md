@@ -14,6 +14,13 @@ against the official OpenWrt 25.12.7 SDK. Each package keeps its own upstream li
 | luci-app-syncthing | https://github.com/kiddin9/op-packages (feed recipe); upstream LuCI app | see package files |
 | luci-app-smartdns | https://github.com/pymumu/smartdns | GPL-3.0-or-later |
 
+| luci-app-wolplus | kidin9/op-packages (feeds recipe); upstream LuCI app | see package files |
+| luci-app-v2raya-nextgen | kidin9/op-packages (feeds recipe); upstream v2rayA project (Apache-2.0) | Apache-2.0 |
+| luci-app-homeproxy | kidin9/op-packages (feeds recipe); ImmortalWrt homeproxy | GPL-2.0-only (per file headers) |
+| luci-app-mosdns | kidin9/op-packages (feeds recipe); upstream mosdns | GPL-3.0-only |
+| mosdns | https://github.com/IrineSistiana/mosdns | GPL-3.0-only |
+| geo2txt | https://github.com/sbwml/geo2txt | see package files |
+
 For each package directory under `feed/`, preserve the upstream LICENSE/README and copyright
 headers. If any rights holder objects, the offending package will be removed.
 

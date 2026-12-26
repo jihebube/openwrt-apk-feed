@@ -37,15 +37,20 @@ the opkg era, built and signed automatically by GitHub Actions.
 - luci-app-socat
 - luci-app-syncthing
 - luci-app-smartdns
+- luci-app-wolplus
+- luci-app-v2raya-nextgen
+- luci-app-homeproxy
+- luci-app-mosdns（本源自建核心：mosdns 5.3.4-r23、geo2txt 1.0.1-r2）
 - 以及上述包自动带出的中文/多语言 i18n 包
 
-首批验证：2026-12-26 用临时 key + repositories-file（不改路由器配置）在 25.12.7 路由器上执行
-`apk update` / `apk search` / `apk add --simulate`，签名索引被接受，依赖链（syncthing/frpc/smartdns 等）可解析。
+已做验证（临时 key + repositories-file，不改路由器配置，25.12.7 路由器）：
+- 首批 5 个包 + 第二批 4 个插件/2 个核心：`apk update`（合并索引 11695 包）、`apk search` 全部可见
+- `apk add --simulate` 依赖可解析：wolplus（1 包）、mosdns（geo2txt + luci-app-mosdns，核心已装/可拉）、homeproxy（sing-box 1.13.21 + ucode-mod-digest + luci-app-homeproxy）、v2raya-nextgen（v2raya 已装）
 
 ## 待处理 / 下一批
 
 - luci-app-openclash：依赖 ruby → 需要先编 rustc 1.96（host，含 LLVM），首次 CI 冷构建超过 100 分钟，暂缓；
-  需加构建缓存或单独跑一次后缓存产物。
+  已确认 SDK 会因 feeds install 自动拉依赖并编译整套依赖闭包（尝试禁用 .config 依赖无效），需做缓存或单独长任务。
 - luci-app-adguardhome：从 op-packages 拷入的目录带 15 个 quilt patches 与自包含源码冲突，构建失败，已从首批移除；
   下一批改找上游干净源码。
 - 后续按 Kwrt 25.12 目录分档扩充（代理/DNS/下载/NAS/网络工具等），并剔除官方源已有的重复包。
