@@ -1,0 +1,13 @@
+{
+    "admin/system/partexp": {
+        "title": "Partition Expansion",
+        "order": 54,
+        "action": {
+            "type": "view",
+            "path": "partexp"
+        },
+        "depends": {
+            "acl": ["luci-app-partexp"]
+        }
+    }
+}
