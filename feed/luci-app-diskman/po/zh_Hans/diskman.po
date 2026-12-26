@@ -1,0 +1,573 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: luci-app-diskman\n"
+"PO-Revision-Date: 2026-12-15 01:40+0800\n"
+"Last-Translator: OpenWrt LuCI Maintainers\n"
+"Language-Team: Chinese (Simplified)\n"
+"Language: zh_Hans\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:160
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:165
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:425
+msgid "%s is in use! Please unmount it first!"
+msgstr "%s 正在使用中，请先卸载！"
+
+#: applications/luci-app-diskman/luasrc/view/diskman/cbi/xsimpleform.htm:5
+msgid "-- Please choose --"
+msgstr "-- 请选择 --"
+
+#: applications/luci-app-diskman/luasrc/view/diskman/cbi/xsimpleform.htm:6
+msgid "-- custom --"
+msgstr "-- 自定义 --"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:84
+msgid "Active"
+msgstr "活动"
+
+#: applications/luci-app-diskman/luasrc/view/diskman/smart_detail.htm:99
+msgid "Attribute"
+msgstr "属性"
+
+#: applications/luci-app-diskman/luasrc/view/diskman/cbi/xsimpleform.htm:58
+msgid "Back to Overview"
+msgstr "返回概览"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/btrfs.lua:27
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:93
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:292
+msgid "Btrfs"
+msgstr "Btrfs"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/btrfs.lua:46
+msgid "Btrfs Info"
+msgstr "Btrfs 信息"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:366
+msgid "Btrfs Label"
+msgstr "Btrfs 卷标"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:380
+msgid "Btrfs Member"
+msgstr "Btrfs 阵列成员"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:371
+msgid "Btrfs Raid Level"
+msgstr "Btrfs RAID 级别"
+
+#: applications/luci-app-diskman/luasrc/view/diskman/cbi/xsimpleform.htm:62
+#: applications/luci-app-diskman/luasrc/view/diskman/partition_info.htm:86
+msgid "Cancel"
+msgstr "取消"
+
+#: applications/luci-app-diskman/luasrc/view/diskman/smart_detail.htm:194
+msgid "Collecting data..."
+msgstr "正在收集数据..."
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/btrfs.lua:165
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/btrfs.lua:189
+msgid "Create"
+msgstr "创建"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:399
+msgid "Create Btrfs"
+msgstr "创建 Btrfs"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:348
+msgid "Create Raid"
+msgstr "创建 RAID"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:286
+msgid "Creation"
+msgstr "创建阵列"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/btrfs.lua:49
+msgid "Data"
+msgstr "数据"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/btrfs.lua:134
+msgid "Default"
+msgstr "默认"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:188
+msgid "Default 1 MiB alignment, support +size{b,k,m,g,t} or 100% in End Sector"
+msgstr "默认按 1 MiB 对齐，【终止扇区】支持 +容量{b,k,m,g,t}（如 +500m、+10g、+1t）或 100%"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/btrfs.lua:120
+msgid "Default Subvolume"
+msgstr "默认子卷"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/btrfs.lua:169
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/btrfs.lua:173
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/btrfs.lua:184
+msgid "Delete"
+msgstr "删除"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/btrfs.lua:233
+msgid "Destination Path (optional)"
+msgstr "目标路径（可选）"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:113
+msgid "Device"
+msgstr "设备"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:76
+msgid "Device Info"
+msgstr "设备信息"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:255
+msgid "Device NOT found!"
+msgstr "未找到设备！"
+
+#: applications/luci-app-diskman/luasrc/controller/diskman.lua:30
+msgid "Disk Man"
+msgstr "磁盘管理"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:35
+msgid "DiskMan"
+msgstr "DiskMan 磁盘管理"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:59
+msgid "Disks"
+msgstr "磁盘"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:153
+msgid "Eject"
+msgstr "弹出"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:218
+msgid "End Sector"
+msgstr "终止扇区"
+
+#: applications/luci-app-diskman/luasrc/model/diskman.lua:291
+#: applications/luci-app-diskman/luasrc/model/diskman.lua:338
+msgid "Estimated lifetime exceeded"
+msgstr "已超过预估寿命"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:143
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:276
+msgid "File System"
+msgstr "文件系统"
+
+#: applications/luci-app-diskman/luasrc/model/diskman.lua:329
+msgid "Firmware Revision"
+msgstr "固件版本"
+
+#: applications/luci-app-diskman/luasrc/view/diskman/smart_detail.htm:100
+msgid "Flag"
+msgstr "标记"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:293
+#: applications/luci-app-diskman/luasrc/view/diskman/partition_info.htm:85
+msgid "Format"
+msgstr "格式化"
+
+#: applications/luci-app-diskman/luasrc/view/diskman/partition_info.htm:84
+msgid "Format Partition:"
+msgstr "格式化分区："
+
+#: applications/luci-app-diskman/luasrc/view/diskman/partition_info.htm:83
+msgid "Formatting..."
+msgstr "正在格式化..."
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/btrfs.lua:53
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:238
+msgid "Free Space"
+msgstr "空闲空间"
+
+#: applications/luci-app-diskman/luasrc/model/diskman.lua:328
+msgid "Hardware Revision"
+msgstr "硬件版本"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:68
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:117
+msgid "Health"
+msgstr "健康状态"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/btrfs.lua:96
+#: applications/luci-app-diskman/luasrc/view/diskman/smart_detail.htm:98
+msgid "ID"
+msgstr "ID"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:394
+msgid "Invalid End Sector!"
+msgstr "无效的终止扇区！"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:347
+msgid "Invalid Start Sector!"
+msgstr "无效的起始扇区！"
+
+#: applications/luci-app-diskman/luasrc/view/diskman/smart_detail.htm:96
+msgid "KEY"
+msgstr "项目"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/btrfs.lua:56
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:95
+msgid "Label"
+msgstr "卷标"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:108
+msgid "Level"
+msgstr "级别"
+
+#: applications/luci-app-diskman/luasrc/model/diskman.lua:344
+msgid "Life Time Estimation A (SLC)"
+msgstr "寿命磨损预估 A (SLC)"
+
+#: applications/luci-app-diskman/luasrc/model/diskman.lua:345
+msgid "Life Time Estimation B (MLC/TLC)"
+msgstr "寿命磨损预估 B (MLC/TLC)"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/btrfs.lua:27
+msgid "Manage Btrfs"
+msgstr "管理 Btrfs 文件系统"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:35
+msgid "Manage Disks over LuCI."
+msgstr "通过 LuCI 管理磁盘、分区、挂载点与阵列。"
+
+#: applications/luci-app-diskman/luasrc/model/diskman.lua:326
+msgid "Manufacturer ID"
+msgstr "制造商 ID"
+
+#: applications/luci-app-diskman/luasrc/model/diskman.lua:330
+msgid "Manufacturing Date"
+msgstr "出厂日期"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/btrfs.lua:48
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:83
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:96
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:109
+msgid "Members"
+msgstr "成员"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/btrfs.lua:50
+msgid "Metadata"
+msgstr "元数据"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:62
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:78
+#: applications/luci-app-diskman/luasrc/model/diskman.lua:324
+msgid "Model"
+msgstr "型号"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:226
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:231
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:243
+msgid "Mount"
+msgstr "挂载"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:164
+msgid "Mount Options"
+msgstr "挂载选项"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:111
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:201
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:241
+msgid "Mount Point"
+msgstr "挂载点"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:251
+msgid "Mount point must start with '/'!"
+msgstr "挂载点必须以 '/' 开头！"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:292
+msgid "Multiple Devices Btrfs Creation"
+msgstr "创建多设备 Btrfs 阵列"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:191
+msgid "Name"
+msgstr "名称"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:326
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:336
+msgid "New"
+msgstr "新建"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/btrfs.lua:213
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/btrfs.lua:242
+msgid "New Snapshot"
+msgstr "新建快照"
+
+#: applications/luci-app-diskman/luasrc/view/diskman/smart_detail.htm:107
+msgid "No attributes to display."
+msgstr "无可显示的属性。"
+
+#: applications/luci-app-diskman/luasrc/model/diskman.lua:298
+#: applications/luci-app-diskman/luasrc/model/diskman.lua:351
+msgid "Normal"
+msgstr "正常"
+
+#: applications/luci-app-diskman/luasrc/model/diskman.lua:327
+msgid "OEM ID"
+msgstr "OEM ID"
+
+#: applications/luci-app-diskman/luasrc/view/diskman/cbi/xnullsection.htm:17
+msgid "One or more fields contain invalid values!"
+msgstr "一个或多个字段包含无效值！"
+
+#: applications/luci-app-diskman/luasrc/view/diskman/cbi/xnullsection.htm:19
+msgid "One or more required fields have no value!"
+msgstr "一个或多个必填字段为空！"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/btrfs.lua:99
+msgid "Otime"
+msgstr "创建时间"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:30
+msgid "Partition Disk over LuCI."
+msgstr "通过 LuCI 管理磁盘分区与格式化。"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:30
+msgid "Partition Management"
+msgstr "分区管理"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:192
+msgid "Partition Name"
+msgstr "分区名"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:66
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:81
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:83
+msgid "Partition Table"
+msgstr "分区表"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:421
+msgid "Partition not exists!"
+msgstr "分区不存在！"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:187
+msgid "Partitions Info"
+msgstr "分区信息"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/btrfs.lua:102
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:61
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:78
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:77
+msgid "Path"
+msgstr "路径"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/btrfs.lua:246
+msgid "Please input Source Path of snapshot, Source Path must start with '/'"
+msgstr "请输入快照源路径，源路径必须以 '/' 开头"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/btrfs.lua:191
+msgid "Please input Subvolume Path, Subvolume must start with '/'"
+msgstr "请输入子卷路径，子卷路径必须以 '/' 开头"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/btrfs.lua:256
+msgid "Please input valid Destination Path starting with '/'"
+msgstr "请输入以 '/' 开头的有效目标路径"
+
+#: applications/luci-app-diskman/luasrc/view/diskman/partition_info.htm:82
+msgid "Please select file system!"
+msgstr "请选择文件系统！"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:247
+msgid "Please specify both device and mount point!"
+msgstr "请同时指定设备与挂载点！"
+
+#: applications/luci-app-diskman/luasrc/model/diskman.lua:355
+msgid "Pre-EOL Info"
+msgstr "寿命预警状态 (Pre-EOL)"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:289
+msgid "RAID"
+msgstr "RAID"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:289
+msgid "RAID Creation"
+msgstr "创建 RAID 阵列"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:76
+msgid "RAID Devices"
+msgstr "RAID 设备"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:79
+msgid "RAID mode"
+msgstr "RAID 模式"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:304
+msgid "Raid Level"
+msgstr "RAID 级别"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:329
+msgid "Raid Member"
+msgstr "RAID 阵列成员"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:298
+msgid "Raid Name"
+msgstr "RAID 名称"
+
+#: applications/luci-app-diskman/luasrc/view/diskman/smart_detail.htm:106
+msgid "Raw"
+msgstr "原始值"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/btrfs.lua:223
+msgid "Readonly"
+msgstr "只读"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:151
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:323
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:418
+msgid "Remove"
+msgstr "移除"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:44
+msgid "Rescan Disks"
+msgstr "重新扫描磁盘"
+
+#: applications/luci-app-diskman/luasrc/view/diskman/cbi/xsimpleform.htm:76
+msgid "Reset"
+msgstr "重置"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:113
+msgid "Rotation Rate"
+msgstr "转速"
+
+#: applications/luci-app-diskman/luasrc/view/diskman/smart_detail.htm:189
+msgid "S.M.A.R.T. Attributes"
+msgstr "S.M.A.R.T. 属性"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:67
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:112
+msgid "SATA Version"
+msgstr "接口版本"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:81
+msgid "Sector Size"
+msgstr "逻辑/物理扇区大小"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:63
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:79
+#: applications/luci-app-diskman/luasrc/model/diskman.lua:325
+msgid "Serial Number"
+msgstr "序列号"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/btrfs.lua:137
+msgid "Set Default"
+msgstr "设为默认"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/btrfs.lua:51
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:64
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:80
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:80
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:233
+msgid "Size"
+msgstr "容量"
+
+#: applications/luci-app-diskman/luasrc/view/diskman/cbi/xsimpleform.htm:67
+msgid "Skip"
+msgstr "跳过"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/btrfs.lua:100
+msgid "Snapshots"
+msgstr "快照"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/btrfs.lua:216
+msgid "Source Path"
+msgstr "源路径"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:203
+msgid "Start Sector"
+msgstr "起始扇区"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:68
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:82
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:115
+msgid "Status"
+msgstr "状态"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/btrfs.lua:95
+msgid "SubVolumes"
+msgstr "子卷"
+
+#: applications/luci-app-diskman/luasrc/view/diskman/cbi/xsimpleform.htm:71
+msgid "Submit"
+msgstr "提交"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:65
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:111
+msgid "Temp"
+msgstr "温度"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/btrfs.lua:233
+msgid "The path where you want to store the snapshot"
+msgstr "存放快照的目标路径"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/btrfs.lua:216
+msgid "The source path for create the snapshot"
+msgstr "用于创建快照的源子卷路径"
+
+#: applications/luci-app-diskman/luasrc/view/diskman/smart_detail.htm:103
+msgid "Thresh"
+msgstr "阈值"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/btrfs.lua:97
+msgid "Top Level"
+msgstr "父级 ID"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:235
+#: applications/luci-app-diskman/luasrc/model/diskman.lua:323
+#: applications/luci-app-diskman/luasrc/view/diskman/smart_detail.htm:104
+msgid "Type"
+msgstr "类型"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/btrfs.lua:47
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/btrfs.lua:98
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:94
+msgid "UUID"
+msgstr "UUID"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:235
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:266
+msgid "Umount"
+msgstr "卸载"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/btrfs.lua:64
+msgid "Update"
+msgstr "更新"
+
+#: applications/luci-app-diskman/luasrc/view/diskman/smart_detail.htm:105
+msgid "Updated"
+msgstr "更新方式"
+
+#: applications/luci-app-diskman/luasrc/model/diskman.lua:302
+#: applications/luci-app-diskman/luasrc/model/diskman.lua:353
+msgid "Urgent"
+msgstr "紧急"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/btrfs.lua:54
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:239
+msgid "Usage"
+msgstr "使用率"
+
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/btrfs.lua:52
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/disks.lua:97
+#: applications/luci-app-diskman/luasrc/model/cbi/diskman/partition.lua:237
+msgid "Used"
+msgstr "已用空间"
+
+#: applications/luci-app-diskman/luasrc/view/diskman/smart_detail.htm:97
+msgid "VALUE"
+msgstr "值"
+
+#: applications/luci-app-diskman/luasrc/view/diskman/smart_detail.htm:101
+msgid "Value"
+msgstr "当前值"
+
+#: applications/luci-app-diskman/luasrc/model/diskman.lua:300
+#: applications/luci-app-diskman/luasrc/model/diskman.lua:352
+msgid "Warning"
+msgstr "预警"
+
+#: applications/luci-app-diskman/luasrc/view/diskman/partition_info.htm:81
+msgid "Warning! This will overwrite existing partitions! Modify the partition table?"
+msgstr "警告：此操作将覆盖磁盘上的现有分区！确定修改分区表吗？"
+
+#: applications/luci-app-diskman/luasrc/view/diskman/smart_detail.htm:102
+msgid "Worst"
+msgstr "最差值"
