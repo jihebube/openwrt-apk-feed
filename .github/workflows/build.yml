@@ -37,6 +37,8 @@ jobs:
           PACKAGES: ${{ github.event_name == 'workflow_dispatch' && inputs.packages || 'luci-app-tailscale-community luci-app-frpc luci-app-socat luci-app-syncthing luci-app-smartdns luci-app-wolplus luci-app-v2raya-nextgen luci-app-homeproxy luci-app-mosdns mosdns geo2txt' }}
           INDEX: "1"
           PRIVATE_KEY: ${{ secrets.APK_PRIVATE_KEY }}
+          NO_REFRESH_CHECK: "1"
+          NO_SHFMT_CHECK: "1"
           V: s
 
       - name: Collect feed files
