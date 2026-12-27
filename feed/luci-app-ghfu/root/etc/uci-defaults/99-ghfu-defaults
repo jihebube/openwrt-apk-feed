@@ -1,0 +1,6 @@
+#!/bin/sh
+
+[ -s /etc/ghfu_flash_epoch ] || date +%s > /etc/ghfu_flash_epoch
+rm -rf /tmp/luci-modulecache /tmp/luci-indexcache* /tmp/ghfu-check-cache.json
+
+exit 0

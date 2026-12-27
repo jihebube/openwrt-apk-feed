@@ -1,0 +1,50 @@
+{
+	"luci-app-crontab-wizard": {
+		"description": "Grant access to scheduled tasks manager (crontab_wizard)",
+		"read": {
+			"file": {
+				"/etc/crontabs/root": [ "read" ]
+			},
+			"ubus": {
+				"file": [ "read" ]
+			},
+			"uci": [ "crontab_wizard" ]
+		},
+		"write": {
+			"file": {
+				"/etc/crontabs/root": [ "write" ],
+				"/etc/init.d/cron": [ "exec" ],
+				"/etc/init.d/cron reload": [ "exec" ],
+				"/etc/init.d/cron restart": [ "exec" ],
+				"/usr/libexec/crontab-wizard-run": [ "exec" ],
+				"/usr/libexec/crontab-wizard-run *": [ "exec" ],
+				"/usr/libexec/crontab-wizard-ai": [ "exec" ],
+				"/usr/libexec/crontab-wizard-ai *": [ "exec" ]
+			},
+			"ubus": {
+				"file": [ "exec", "write" ]
+			},
+			"uci": [ "crontab_wizard" ]
+		}
+	},
+	"luci-mod-system-cron": {
+		"read": {
+			"uci": [ "crontab_wizard" ]
+		},
+		"write": {
+			"file": {
+				"/etc/init.d/cron": [ "exec" ],
+				"/etc/init.d/cron reload": [ "exec" ],
+				"/etc/init.d/cron restart": [ "exec" ],
+				"/usr/libexec/crontab-wizard-run": [ "exec" ],
+				"/usr/libexec/crontab-wizard-run *": [ "exec" ],
+				"/usr/libexec/crontab-wizard-ai": [ "exec" ],
+				"/usr/libexec/crontab-wizard-ai *": [ "exec" ]
+			},
+			"ubus": {
+				"file": [ "exec", "write" ]
+			},
+			"uci": [ "crontab_wizard" ]
+		}
+	}
+}

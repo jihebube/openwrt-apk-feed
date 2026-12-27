@@ -1,12 +1,13 @@
-name: Build apk feed
+name: Build apk feed (incremental)
 
 on:
   workflow_dispatch:
     inputs:
       packages:
-        description: "Space separated package names to build (default: first batch)"
+        description: "Space separated NEW package names to build and merge into the existing Pages feed"
         type: string
-        default: "luci-app-socat luci-app-syncthing luci-app-smartdns luci-app-wolplus luci-app-v2raya-nextgen luci-app-homeproxy luci-app-mosdns mosdns geo2txt luci-app-nikki nikki mihomo luci-app-ddns-go ddns-go luci-app-openlist2 openlist2 luci-app-vlmcsd vlmcsd luci-app-zerotier luci-app-openvpn-server luci-app-partexp transmission-web-control luci-app-passwall2 geoview tcping chinadns-ng cloudflared-next luci-app-cloudflared-next luci-app-diskman luci-app-rclone luci-app-openvpn-client luci-app-ipsec-server luci-app-openvpn-plus luci-app-aliddns luci-app-cf-dns-speedtest luci-app-dnspod luci-app-ipinfo luci-app-onliner luci-app-temp-status luci-app-timedreboot luci-app-sysctl luci-app-rtbwmon luci-app-substore luci-app-supervisord luci-app-haproxy-manager luci-app-microsocks luci-app-tcpdump luci-app-xray luci-app-nekobox luci-app-dnscrypt-proxy2 luci-app-dnsproxy luci-app-cifs-mount luci-app-dnsleaktest luci-app-dnsmasq-ipset luci-app-dynv6 luci-app-filetransfer luci-app-guest-wifi luci-app-iperf luci-app-iperf3-server luci-app-macvlan luci-app-netdata luci-app-netstat luci-app-nfs luci-app-pppoe-server luci-app-rtorrent luci-app-sms-tool luci-app-snmpd-ssl luci-app-vsftpd luci-app-webdav luci-app-ympd luci-app-cloudreve luci-app-ipsec-vpnd luci-app-airplay2 luci-app-cpe luci-app-easyupdate luci-app-easyconfig-transfer luci-app-fileassistant luci-app-gps luci-app-homebridge luci-app-kodexplorer luci-app-log luci-app-mail luci-app-openvpn-server-client luci-app-pptp-server luci-app-pptpd luci-app-pushbot luci-app-quickactions luci-app-quickfile luci-app-ramfree luci-app-repeater luci-app-shanligong luci-app-shutdown luci-app-smbuser luci-app-synology luci-app-taskplan luci-app-taskschedule luci-app-timecontrol luci-app-timewol luci-app-torbp luci-app-ttl luci-app-vantage luci-app-vnt2 luci-app-xlnetacc luci-app-xray-status luci-app-wizzard luci-app-wifidog luci-app-wrqr luci-app-tinyfilemanager"
+        required: true
+        default: "luci-app-alpha-config luci-app-ap-switch luci-app-autoreboot luci-app-autorepeater luci-app-autoshell luci-app-cd8021x luci-app-cf-optimizer luci-app-chatgpt-web luci-app-conntrack luci-app-control-timewol luci-app-cpu-perf luci-app-cpu-status luci-app-crontab-wizard luci-app-disks-info luci-app-dogcom luci-app-dufs luci-app-ghfu luci-app-iconhub luci-app-interfaces-statistics luci-app-kucat-config luci-app-mac luci-app-pingpacket luci-app-poweroff luci-app-public-ip-monitor luci-app-syncdial"
 
 permissions:
   contents: read
@@ -19,7 +20,7 @@ concurrency:
 
 jobs:
   build:
-    name: Build packages (x86_64-25.12.7)
+    name: Build new packages and merge feed
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -28,32 +29,57 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Build with OpenWrt SDK
+      - name: Sync existing feed from Pages
+        run: |
+          set -euo pipefail
+          mkdir -p site/25.12/x86_64 site/keys
+          BASE="https://jihebube.github.io/openwrt-apk-feed/25.12/x86_64"
+          export BASE
+          if curl -fsSL --retry 3 --retry-delay 2 --max-time 60 "$BASE/SHA256SUMS" -o /tmp/old-sha; then
+            grep '\.apk$' /tmp/old-sha | awk '{print $2}' | \
+              xargs -r -P 8 -I{} bash -c 'curl -fsSL --retry 3 --retry-delay 2 --max-time 180 "$BASE/{}" -o "site/25.12/x86_64/{}" || { echo "WARN skip {}"; rm -f "site/25.12/x86_64/{}"; }'
+          fi
+          echo "existing apks: $(ls site/25.12/x86_64/*.apk 2>/dev/null | wc -l)"
+
+      - name: Build NEW packages with OpenWrt SDK
         uses: openwrt/gh-action-sdk@v11
         env:
           ARCH: x86_64-25.12.7
           FEED_DIR: ${{ github.workspace }}/feed
           FEEDNAME: jihe
-          PACKAGES: ${{ github.event_name == 'workflow_dispatch' && inputs.packages || 'luci-app-socat luci-app-syncthing luci-app-smartdns luci-app-wolplus luci-app-v2raya-nextgen luci-app-homeproxy luci-app-mosdns mosdns geo2txt luci-app-nikki nikki mihomo luci-app-ddns-go ddns-go luci-app-openlist2 openlist2 luci-app-vlmcsd vlmcsd luci-app-zerotier luci-app-openvpn-server luci-app-partexp transmission-web-control luci-app-passwall2 geoview tcping chinadns-ng cloudflared-next luci-app-cloudflared-next luci-app-diskman luci-app-rclone luci-app-openvpn-client luci-app-ipsec-server luci-app-openvpn-plus luci-app-aliddns luci-app-cf-dns-speedtest luci-app-dnspod luci-app-ipinfo luci-app-onliner luci-app-temp-status luci-app-timedreboot luci-app-sysctl luci-app-rtbwmon luci-app-substore luci-app-supervisord luci-app-haproxy-manager luci-app-microsocks luci-app-tcpdump luci-app-xray luci-app-nekobox luci-app-dnscrypt-proxy2 luci-app-dnsproxy luci-app-cifs-mount luci-app-dnsleaktest luci-app-dnsmasq-ipset luci-app-dynv6 luci-app-filetransfer luci-app-guest-wifi luci-app-iperf luci-app-iperf3-server luci-app-macvlan luci-app-netdata luci-app-netstat luci-app-nfs luci-app-pppoe-server luci-app-rtorrent luci-app-sms-tool luci-app-snmpd-ssl luci-app-vsftpd luci-app-webdav luci-app-ympd luci-app-cloudreve luci-app-ipsec-vpnd luci-app-airplay2 luci-app-cpe luci-app-easyupdate luci-app-easyconfig-transfer luci-app-fileassistant luci-app-gps luci-app-homebridge luci-app-kodexplorer luci-app-log luci-app-mail luci-app-openvpn-server-client luci-app-pptp-server luci-app-pptpd luci-app-pushbot luci-app-quickactions luci-app-quickfile luci-app-ramfree luci-app-repeater luci-app-shanligong luci-app-shutdown luci-app-smbuser luci-app-synology luci-app-taskplan luci-app-taskschedule luci-app-timecontrol luci-app-timewol luci-app-torbp luci-app-ttl luci-app-vantage luci-app-vnt2 luci-app-xlnetacc luci-app-xray-status luci-app-wizzard luci-app-wifidog luci-app-wrqr luci-app-tinyfilemanager' }}
-          INDEX: "1"
+          PACKAGES: ${{ inputs.packages }}
+          INDEX: "0"
           PRIVATE_KEY: ${{ secrets.APK_PRIVATE_KEY }}
           NO_REFRESH_CHECK: "1"
           NO_SHFMT_CHECK: "1"
           V: s
 
-      - name: Collect feed files
+      - name: Merge new apks into feed
         run: |
           set -euo pipefail
           SRC="bin/packages/x86_64/jihe"
-          echo "== built files =="
-          ls -la "$SRC"
-          mkdir -p site/25.12/x86_64 site/keys
+          echo "== new files =="
+          ls -la "$SRC" | head -80
           cp -v "$SRC"/*.apk site/25.12/x86_64/
-          cp -v "$SRC"/packages.adb site/25.12/x86_64/
-          [ -f "$SRC/index.json" ] && cp -v "$SRC/index.json" site/25.12/x86_64/
           cp -v keys/jihe-feed.pem site/keys/
+          echo "total apks: $(ls site/25.12/x86_64/*.apk | wc -l)"
+
+      - name: Rebuild signed index over all apks
+        env:
+          APK_PRIVATE_KEY: ${{ secrets.APK_PRIVATE_KEY }}
+        run: |
+          set -euo pipefail
+          mkdir -p .sdkwork
+          printf '%s' "$APK_PRIVATE_KEY" > .sdkwork/private-key.pem
+          chmod 600 .sdkwork/private-key.pem
+          docker run --rm \
+            -v "$PWD/site/25.12/x86_64:/feedfiles" \
+            -v "$PWD/scripts:/scripts:ro" \
+            -v "$PWD/.sdkwork:/work:ro" \
+            ghcr.io/openwrt/sdk:x86_64-25.12.7 \
+            bash /scripts/reindex.sh
+          rm -rf .sdkwork
           (cd site/25.12/x86_64 && sha256sum *.apk packages.adb > SHA256SUMS)
-          echo "== site =="; find site -type f -maxdepth 4
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
