@@ -1,0 +1,95 @@
+/* netstat-usage.css
+ *
+ * Layout only. Backgrounds, borders and text colours all come from the
+ * active LuCI theme (the pages sit inside its standard cbi-section and use
+ * its cbi-tabmenu tabs), so they follow the theme switcher, light or dark.
+ */
+.netstat-dashboard {
+    --ns-muted: 0.7;
+}
+
+.netstat-intro {
+    margin: 0 0 12px;
+    font-size: 13px;
+    opacity: var(--ns-muted);
+}
+
+.netstat-summary {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+    font-size: 13px;
+}
+
+.netstat-summary-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 600;
+}
+
+.netstat-summary-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.netstat-summary-dot.rx { background: #16a34a; }
+.netstat-summary-dot.tx { background: #d97706; }
+
+.netstat-summary-label {
+    opacity: var(--ns-muted);
+    font-weight: 400;
+    margin-right: 2px;
+}
+
+.netstat-summary-total {
+    margin-left: auto;
+}
+
+.netstat-chart-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+}
+
+.netstat-chart-title {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.netstat-chart-badge {
+    font-size: 12px;
+    opacity: var(--ns-muted);
+}
+
+.netstat-chart-badge::before { content: "("; }
+.netstat-chart-badge::after  { content: ")"; }
+
+.netstat-chart-box {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+}
+
+.netstat-empty {
+    padding: 32px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.netstat-empty-icon {
+    font-size: 36px;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.netstat-hint {
+    margin-top: 6px;
+    font-size: 12px;
+    opacity: var(--ns-muted);
+}

@@ -1,0 +1,6 @@
+
+config config
+	option prefer ''
+	option backend 'normal'
+	option mode 'daily'
+	option vnstat_autoadd '1'
