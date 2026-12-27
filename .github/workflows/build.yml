@@ -69,9 +69,9 @@ jobs:
           APK_PRIVATE_KEY: ${{ secrets.APK_PRIVATE_KEY }}
         run: |
           set -euo pipefail
-          mkdir -p .sdkwork
+          mkdir -p -m 755 .sdkwork
           printf '%s' "$APK_PRIVATE_KEY" > .sdkwork/private-key.pem
-          chmod 600 .sdkwork/private-key.pem
+          chmod 644 .sdkwork/private-key.pem
           docker run --rm \
             -v "$PWD/site/25.12/x86_64:/feedfiles" \
             -v "$PWD/scripts:/scripts:ro" \
