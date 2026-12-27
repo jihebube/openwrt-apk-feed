@@ -1,0 +1,652 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "OpenVPN Server"
+msgstr "OpenVPN 服务器"
+
+msgid "An easy config OpenVPN Server Web-UI"
+msgstr "易于使用的 OpenVPN 服务器 Web-UI"
+
+msgid "Base Setting"
+msgstr "基本设置"
+
+msgid "Enable"
+msgstr "启用"
+
+msgid "Port"
+msgstr "端口"
+
+msgid "WAN DDNS or IP"
+msgstr "WAN口的 DDNS域名 或者 IP"
+
+
+msgid "Client Network"
+msgstr "客户端网段"
+
+msgid "VPN Client Network IP with subnet"
+msgstr "客户端分配的网段地址（默认为 10.8.0.0 255.255.255.0）"
+
+
+msgid "Client Settings"
+msgstr "客户端推送配置"
+
+msgid "OpenVPN Client config file"
+msgstr "OpenVPN 客户端配置文件"
+
+
+msgid "Download .ovpn file"
+msgstr "一键下载 .ovpn 文件"
+
+msgid "If you are using IOS client, please download this .ovpn file and send it via QQ or Email to your IOS device"
+msgstr "如果你使用的是 iOS 设备，你可以使用 QQ 或者邮件发送到自己的设备上用 OpenVPN 客户端打开导入"
+
+msgid "Special Code"
+msgstr "特殊代码"
+
+msgid "(!)Special Code you know that add in to client .ovpn file"
+msgstr "(!)特殊代码将自动合并到客户端的 .ovpn 配置文件中"
+
+msgid "Set route 192.168.0.0 255.255.255.0 and dhcp-option DNS 192.168.0.1 base on your router"
+msgstr "根据路由的实际LAN IP 修改 route 192.168.0.0 255.255.255.0 和 dhcp-option DNS 192.168.0.1 这两行"
+
+msgid "OpenVPN status"
+msgstr "OpenVPN 运行状态"
+
+msgid "Running log"
+msgstr "运行日志"
+
+msgid "Login log"
+msgstr "登陆日志"
+
+msgid "user password verify"
+msgstr "帐号密码验证"
+
+msgid "Default: /usr/libexec/openvpn/checkpsw.sh via-env, leave it empty to disable"
+msgstr "默认设置:/usr/libexec/openvpn/checkpsw.sh via-env,留空禁用"
+
+msgid "script_security: to use with user and password"
+msgstr "script_security配合帐号密码验证使用"
+
+msgid "Default 3, leave it empty to disable"
+msgstr "默认设置:3,留空禁用"
+
+msgid "This option allows multiple clients to connect using the same certificate and key and assign different IP addresses"
+msgstr "这个选项允许多个客户端使用相同的证书和密钥进行连接，并分配不同的 IP"
+
+msgid "Allow clients to see each other, otherwise multiple clients can only access the server and cannot connect to each other"
+msgstr "允许客户端之间相互可见，否则多个客户端只能看到服务器，而看不到彼此"
+
+msgid "After this option is enabled, the client does not need cert and key. If this option is not enabled, cert and key and user password double verification are required."
+msgstr "打开后客户端则不需要cert和key,不打开则需要cert和key以及帐号密码双重验证"
+
+msgid "If you use user password verification only, remember to delete the key and cert."
+msgstr "如果使用单独帐号密码验证,一定要记得删除key和cert内容"
+
+msgid "Client code"
+msgstr "客户端代码"
+
+msgid "Here is the code that you want to add to the .ovpn file. If you use user password verification, you need to add auth-user-pass"
+msgstr "想要加入到.ovpn文件里的代码,如果使用帐号密码验证则需要加入auth-user-pass"
+
+msgid "User and password"
+msgstr "帐号密码"
+
+msgid "Each line contains a pair of user and password, separated by a space"
+msgstr "每行一组帐号密码,帐号密码中间空格隔开"
+
+msgid "compess use lzo"
+msgstr "使用lzo"
+
+msgid "Use the UserName provided by the client as the Common Name"
+msgstr "使用客户端提供的UserName作为Common Name"
+
+msgid "Authentication script"
+msgstr "认证脚本"
+
+msgid "user pass code"
+msgstr "帐号密码"
+
+msgid "OpenVPN Client Config"
+msgstr "OpenVPN 客户端配置"
+
+msgid "Delete config file"
+msgstr "删除配置文件"
+
+msgid "Delete conf"
+msgstr "删除配置并停止服务"
+
+msgid "Start Client Only Button"
+msgstr "仅启动客户端"
+
+msgid "each one code one line username first"
+msgstr "第一行写用户名，第二行写密码，仅仅在客户端代码里加入auth-user-pass pass.txt才有效"
+
+msgid "An easy config OpenVPN Client Web-UI"
+msgstr "简单的OpenVPN客户端WEB界面"
+
+msgid "Here is the code that you want to add to the .ovpn file. If you use user password verification, you need to add auth-user-pass pass.txt"
+msgstr "目前仅仅支持openvpn的.ovpn格式作为客户端，在windows用文本方式打开.ovpn文件，粘贴到上面空白处，如果需要帐号密码验证你需要加入 auth-user-pass pass.txt到.ovpn文件。"
+
+msgid "Clear the client configuration file, note: if you do not use the client mode, be sure to clear the configuration file! The start button in server mode will cause the server and client to start at the same time. If you only want to start the server, click this button."
+msgstr "清除客户端配置文件，注意：如果不使用客户端模式的话务必清除配置文件！服务端模式的启动按钮会导致同时启动服务端和客户端，如果只想启动服务端，点击此按钮。"
+
+msgid "Only start client mode. This button is different from the start button in server mode!"
+msgstr "仅仅启动客户端模式。此按钮与服务端模式的启动按钮不同！"
+
+msgid "Only stop client mode. This button is different from the stop button in server mode!"
+msgstr "仅仅停用客户端模式。此按钮与服务端模式的停用按钮不同！同时禁止openvpn服务，禁止自启动。"
+
+msgid "click save and apply below this page to write config to file"
+msgstr "点击页面下方的保存应用后会写入到配置文件里"
+
+msgid "Click Enable WAN port input data mode below, so that other machines can access this machine. You can also go to the firewall page to set it yourself."
+msgstr "点击下方的启用WAN口输入数据模式，让别的机器可以访问本机。你也可以去防火墙页面自行设置。(非必要设置，不要重复点击一个按钮）"
+
+msgid "Configuration for OpenVPN client instances. The instance name you provide becomes the UCI section name (e.g., 'client1' leads to `config openvpn 'client1'`)."
+msgstr "OpenVPN 客户端实例的配置。您提供的实例名称将成为 UCI 部分名称（例如，'client1' 对应于 `config openvpn 'client1'`）。"
+
+msgid "OpenVPN Client"
+msgstr "OpenVPN 客户端"
+
+msgid "OpenVPN Client Instances"
+msgstr "OpenVPN 客户端实例"
+
+msgid "Enter a unique identifier (e.g., client1, client2) when adding an instance. This identifier is used for the UCI section name and the corresponding .conf file."
+msgstr "添加实例时输入唯一标识符（例如，client1、client2）。该标识符用于 UCI 部分名称和相应的 .conf 文件。"
+
+msgid "Enable Instance"
+msgstr "启用实例"
+
+msgid "Auto-generated based on instance identifier"
+msgstr "根据实例标识符自动生成"
+
+msgid "Invalid instance identifier."
+msgstr "无效的实例标识符。"
+
+msgid "OpenVPN Configuration (.ovpn/.conf)"
+msgstr "OpenVPN 配置 (.ovpn/.conf)"
+
+msgid "Paste the content of the .ovpn or .conf file here. This will be saved to the path shown in 'Base Settings'."
+msgstr "在此粘贴 .ovpn 或 .conf 文件的内容。将保存到“基本设置”中显示的路径。"
+
+msgid "Cannot read file: Invalid instance identifier used for this section."
+msgstr "无法读取文件：此部分使用的实例标识符无效。"
+
+msgid "Authentication File Path"
+msgstr "认证文件路径"
+
+msgid "Enter the path for the authentication file (e.g., /etc/openvpn/password.txt)"
+msgstr "输入认证文件的路径（例如，/etc/openvpn/password.txt）"
+
+msgid "Authentication File Content"
+msgstr "认证文件内容"
+
+msgid "Enter the content of the authentication file (e.g., username on the first line, password on the second line). This will be saved to the path shown above."
+msgstr "输入认证文件的内容（例如，第一行是用户名，第二行是密码）。将保存到上面显示的路径。"
+
+msgid "Failed to restart OpenVPN service."
+msgstr "重启 OpenVPN 服务失败。"
+
+msgid "Removed config file: "
+msgstr "已移除配置文件："
+
+msgid "Error removing config file "
+msgstr "移除配置文件时出错 "
+
+msgid "Removed authentication file: "
+msgstr "已移除认证文件："
+
+msgid "Error removing authentication file "
+msgstr "移除认证文件时出错 "
+
+msgid "Base Settings "
+msgstr "基本设置 "
+
+msgid "OpenVPN Client Authentication "
+msgstr "OpenVPN客户端认证账号密码 "
+
+msgid "Configure authentication files for OpenVPN client instances. "
+msgstr "给OpenVPN客户端配置账号密码文件 "
+
+msgid "Config File Path "
+msgstr "配置文件路径 "
+
+msgid "Using LZO compression, it does not support versions above 2.5.X, does not support DCO; if your version number is greater than this version, select NO to disable it."
+msgstr "使用LZO压缩，不支持2.5.X以上的版本，不支持DCO，如果你的版本号大于这个版本选择NO来禁用它"
+
+msgid "This will allow the server to know more info about the client like HWADDR, very useful for managing IoT devices."
+msgstr "这将允许服务器获取更多关于客户端的信息，比如硬件地址（HWADDR），这对于管理物联网设备非常有用。"
+
+msgid "Disabling DCO provides better compatibility but disables acceleration."
+msgstr "禁用DCO可以提供更好的兼容性，但会关闭加速功能。"
+
+# ---- DCO / compression related (added) ----
+
+msgid "Allow Compression"
+msgstr "允许压缩"
+
+msgid "Allow compression, DCO can only be used when set to NO. asym is compatible mode."
+msgstr "允许压缩。只有设为 NO 时才能使用 DCO 加速；asym 为兼容模式。"
+
+msgid "Base Settings"
+msgstr "基本设置"
+
+msgid "Better compatibility but no acceleration. This device does NOT support DCO (kernel module ovpn.ko is missing); unchecking has no effect."
+msgstr "兼容性更好但不走加速。本机不支持 DCO（缺少内核模块 ovpn.ko），取消勾选也不会生效。"
+
+msgid "Better compatibility but no acceleration. This device supports DCO: uncheck to enable it (compression will be turned off automatically)."
+msgstr "兼容性更好但不走加速。本机支持 DCO：取消勾选即可启用（会同时自动关闭压缩）。"
+
+msgid "COMPRESSION CONFIG CONFLICT"
+msgstr "压缩配置冲突"
+
+msgid "Client"
+msgstr "客户端"
+
+msgid "Client Config File Content"
+msgstr "客户端配置内容"
+
+msgid "Collecting data..."
+msgstr "正在收集数据…"
+
+msgid "Config File Path"
+msgstr "配置文件路径"
+
+msgid "Configure authentication files for OpenVPN client instances."
+msgstr "为 OpenVPN 客户端实例配置认证文件。"
+
+msgid "DCO ACTIVE"
+msgstr "DCO 加速中"
+
+msgid "DCO DISABLED"
+msgstr "DCO 已关闭"
+
+msgid "DCO INACTIVE (COMPRESSION CONFLICT)"
+msgstr "DCO 未生效（压缩冲突）"
+
+msgid "DCO NOT SUPPORTED"
+msgstr "DCO 不支持"
+
+msgid "DCO kernel module"
+msgstr "DCO 内核模块"
+
+msgid "Failed to reload OpenVPN service."
+msgstr "OpenVPN 服务重载失败。"
+
+msgid "NOT RUNNING"
+msgstr "未运行"
+
+msgid "OpenVPN Cert"
+msgstr "OpenVPN 证书"
+
+msgid "OpenVPN Client Authentication"
+msgstr "OpenVPN 客户端认证"
+
+msgid "OpenVPN built with DCO"
+msgstr "openvpn 编译支持 DCO"
+
+msgid "RUNNING"
+msgstr "运行中"
+
+msgid "Start"
+msgstr "启动"
+
+msgid "Stop"
+msgstr "停止"
+
+msgid "allow-compression=no and comp_lzo cannot coexist, openvpn will refuse to start."
+msgstr "allow-compression=no 与 comp_lzo 不能共存，openvpn 会拒绝启动。"
+
+msgid "client-to-client"
+msgstr "客户端互通（client-to-client）"
+
+msgid "client_cert_not_required"
+msgstr "客户端免证书（client_cert_not_required）"
+
+msgid "comp_lzo"
+msgstr "LZO 压缩（comp_lzo）"
+
+msgid "disable dco"
+msgstr "关闭 DCO"
+
+msgid "duplicate_cn"
+msgstr "允许重复 CN（duplicate_cn）"
+
+msgid "proto"
+msgstr "传输协议"
+
+msgid "push peer info"
+msgstr "推送客户端信息（push_peer_info）"
+
+msgid "username_as_common_name"
+msgstr "用户名作为 CN（username_as_common_name）"
+
+msgid "Connections"
+msgstr "连接状态"
+
+msgid "OpenVPN Connections"
+msgstr "OpenVPN 连接状态"
+
+msgid "Live clients from the OpenVPN status file."
+msgstr "从 OpenVPN status 文件读取的实时客户端信息。"
+
+msgid "The public IP is the address the client uses to reach the server; behind NAT it is the NAT egress address."
+msgstr "外网 IP 是客户端连接服务器时使用的地址；经过 NAT 时显示的是 NAT 出口地址。"
+
+msgid "Traffic is measured on the server side (received from / sent to the client)."
+msgstr "流量为服务端视角（从客户端接收 / 向客户端发送）。"
+
+msgid "Online users"
+msgstr "在线用户"
+
+msgid "User"
+msgstr "用户"
+
+msgid "VPN IP"
+msgstr "内网 IP"
+
+msgid "Public IP"
+msgstr "外网 IP"
+
+msgid "Received"
+msgstr "接收"
+
+msgid "Sent"
+msgstr "发送"
+
+msgid "Connected since"
+msgstr "连接时间"
+
+msgid "Duration"
+msgstr "在线时长"
+
+msgid "Cipher"
+msgstr "加密算法"
+
+msgid "No clients connected."
+msgstr "当前没有客户端连接。"
+
+msgid "OpenVPN server is not running."
+msgstr "OpenVPN 服务端未运行。"
+
+msgid "Status file not found. Check the status option in the server configuration."
+msgstr "未找到 status 文件，请检查服务端配置中的 status 选项。"
+
+msgid "Status file has not been updated for"
+msgstr "status 文件已超过以下时间未更新："
+
+msgid "Status file"
+msgstr "状态文件"
+
+msgid "Server endpoint"
+msgstr "服务端地址"
+
+msgid "VPN network"
+msgstr "VPN 网段"
+
+msgid "Status updated"
+msgstr "状态更新时间"
+
+msgid "Connection Status"
+msgstr "连接状态"
+
+msgid "Users and Passwords"
+msgstr "账号密码"
+
+msgid "OpenVPN Users"
+msgstr "OpenVPN 账号密码"
+
+msgid "Manage accounts used by checkpsw.sh. The password file is generated automatically on save."
+msgstr "管理 checkpsw.sh 使用的账号，保存时自动生成密码文件。"
+
+msgid "Users"
+msgstr "账号列表"
+
+msgid "Each account is written to /etc/openvpn/server/psw-file as: username password [static_ip]. Leave Static IP empty for a dynamic address."
+msgstr "每个账号会写入 /etc/openvpn/server/psw-file，格式为：用户名 密码 [静态IP]。静态 IP 留空则动态分配。"
+
+msgid "Passwords are stored in plain text because checkpsw.sh reads the password file directly."
+msgstr "由于 checkpsw.sh 直接读取密码文件，密码以明文保存。"
+
+msgid "Use the button above to add an account; click Save & Apply after editing. Delete takes effect immediately."
+msgstr "使用上方按钮添加账号；修改后点“保存并应用”；删除会立即生效。"
+
+msgid "Add account"
+msgstr "添加账号"
+
+msgid "Action"
+msgstr "操作"
+
+msgid "Delete"
+msgstr "删除"
+
+msgid "Delete this account?"
+msgstr "确定删除这个账号？"
+
+msgid "Username"
+msgstr "用户名"
+
+msgid "Username is required"
+msgstr "用户名不能为空"
+
+msgid "Use only letters, digits, dot, underscore and hyphen"
+msgstr "只能使用字母、数字、点、下划线和短横线"
+
+msgid "Username already exists"
+msgstr "用户名已存在"
+
+msgid "Password"
+msgstr "密码"
+
+msgid "Password is required"
+msgstr "密码不能为空"
+
+msgid "Password cannot contain spaces"
+msgstr "密码不能包含空格"
+
+msgid "Leave blank to keep current password"
+msgstr "留空保持不变"
+
+msgid "Leave blank to keep the current password; enter a new value to change it."
+msgstr "留空表示保留当前密码；输入新密码即可修改。"
+
+msgid "Static IP"
+msgstr "静态 IP"
+
+msgid "Optional. Used by connect_script.sh as ifconfig-push; leave empty for dynamic."
+msgstr "可选。connect_script.sh 会将其写入 ifconfig-push；留空则动态分配。"
+
+msgid "Failed to write the password file."
+msgstr "写入密码文件失败。"
+
+msgid "Password file updated. New connections will use the new accounts."
+msgstr "密码文件已更新，新连接将使用新的账号。"
+
+msgid "client_connect"
+msgstr "客户端连接脚本（client_connect）"
+
+msgid "Client connect script. Used to assign a static IP from the third column of the password file."
+msgstr "客户端连接脚本，用于从密码文件第三列分配静态 IP。"
+
+msgid "Accounts"
+msgstr "账号"
+
+msgid "Passwords are managed on the dedicated account page."
+msgstr "密码在专用的账号页面管理。"
+
+msgid "No accounts yet."
+msgstr "还没有账号。"
+
+msgid "Manage Users"
+msgstr "管理账号密码"
+
+msgid "Connect script"
+msgstr "连接脚本"
+
+msgid "Runs when a client connects and writes the static IP from the password file into ifconfig-push."
+msgstr "客户端连接时运行，把密码文件中的静态 IP 写入 ifconfig-push。"
+
+msgid "OpenVPN Logs"
+msgstr "OpenVPN 日志"
+
+msgid "Runtime log and optional scheduled cleanup."
+msgstr "运行日志及可选的定期清理。"
+
+msgid "OpenVPN Log File"
+msgstr "OpenVPN 日志文件"
+
+msgid "OpenVPN Logread Output (last 300 lines)"
+msgstr "OpenVPN 系统日志输出（最近 300 行）"
+
+msgid "OpenVPN Password Log File"
+msgstr "OpenVPN 登录日志文件"
+
+msgid "Scheduled cleanup"
+msgstr "定期清理"
+
+msgid "Disabled"
+msgstr "关闭"
+
+msgid "Daily"
+msgstr "每天"
+
+msgid "Weekly"
+msgstr "每周"
+
+msgid "Monthly"
+msgstr "每月"
+
+msgid "Periodically truncates the OpenVPN log files. The system logread buffer cannot be cleared separately."
+msgstr "定期清空 OpenVPN 日志文件；系统 logread 缓冲区不能单独清空。"
+
+msgid "Clean now"
+msgstr "立即清理"
+
+msgid "Truncate the OpenVPN log files immediately."
+msgstr "立即清空 OpenVPN 日志文件。"
+
+msgid "Last cleanup"
+msgstr "上次清理"
+
+msgid "Never"
+msgstr "从未清理"
+
+msgid "Current log size"
+msgstr "当前日志大小"
+
+msgid "Clear login log"
+msgstr "清空登录日志"
+
+msgid "Clear the login log shown above."
+msgstr "清空上方显示的登录日志。"
+
+msgid "No tun interfaces found"
+msgstr "未找到 tun 接口"
+
+msgid "All tun Interfaces Configuration"
+msgstr "所有 tun 接口配置"
+
+msgid "Clients sharing the same Common Name are kicked together."
+msgstr "同一 Common Name 的多个客户端会被一起踢出。"
+
+msgid "Total"
+msgstr "总流量"
+
+msgid "Last active"
+msgstr "最后活动"
+
+msgid "Actions"
+msgstr "操作"
+
+msgid "Banned"
+msgstr "已禁止"
+
+msgid "Management interface"
+msgstr "管理接口"
+
+msgid "Configured"
+msgstr "已配置"
+
+msgid "Not configured"
+msgstr "未配置"
+
+msgid "Kicked the client."
+msgstr "已踢出客户端。"
+
+msgid "Banned and kicked the client."
+msgstr "已禁止并踢出客户端。"
+
+msgid "Added to the ban list, but kick failed. Check the management interface."
+msgstr "已加入禁止列表，但踢出失败，请检查 management 接口。"
+
+msgid "Unbanned."
+msgstr "已解禁。"
+
+msgid "Invalid request."
+msgstr "请求参数错误。"
+
+msgid "Management command failed."
+msgstr "management 命令执行失败。"
+
+msgid "Kick this client?"
+msgstr "确定踢出这个客户端？"
+
+msgid "Ban this client and kick it?"
+msgstr "确定禁止这个客户端并踢出？"
+
+msgid "Kick"
+msgstr "踢出"
+
+msgid "Ban"
+msgstr "禁止"
+
+msgid "Unban"
+msgstr "解禁"
+
+msgid "Banned clients"
+msgstr "已禁止客户端"
+
+msgid "ago"
+msgstr "前"
+
+msgid "Management interface is not configured; kick/ban will not work until it is enabled and OpenVPN is restarted."
+msgstr "未配置管理接口；启用并重启 OpenVPN 后踢出/禁止功能才会生效。"
+
+msgid "Local management interface used by the connection page for kick/ban. Keep it on 127.0.0.1."
+msgstr "连接页踢出/禁止功能使用的本地管理接口，请保持 127.0.0.1。"
+
+msgid "Kick method"
+msgstr "踢出方式"
+
+msgid "management"
+msgstr "management"
+
+msgid "nftables"
+msgstr "nftables"
+
+msgid "unavailable"
+msgstr "不可用"
+
+msgid "Kick failed. Check the management/nftables setup."
+msgstr "踢出失败，请检查 management/nftables 配置。"
+
+msgid "No kick method available. Enable OpenVPN management or install nftables support."
+msgstr "没有可用的踢出方式，请启用 OpenVPN management 或安装 nftables 支持。"
+
+msgid "Kick uses nftables to reset the client connection; the client list may take up to 60 seconds to clear."
+msgstr "踢出通过 nftables 重置客户端连接；客户端列表最多可能需要 60 秒才会清除。"
+
+msgid "Optional. Only enable on OpenVPN builds with management support; leave empty to use nftables kick."
+msgstr "可选。仅在 OpenVPN 构建支持 management 时启用；留空则使用 nftables 踢出。"
+
+msgid "iptables"
+msgstr "iptables"
+
+msgid "Kick failed. Check the management/iptables/nftables setup."
+msgstr "踢出失败，请检查 management/iptables/nftables 配置。"
+
+msgid "No kick method available. Enable OpenVPN management or use nftables/iptables support."
+msgstr "没有可用的踢出方式，请启用 OpenVPN management 或使用 nftables/iptables。"
+
+msgid "Kick uses iptables to reset the client connection; the client list may take up to 60 seconds to clear."
+msgstr "踢出通过 iptables 重置客户端连接；客户端列表最多可能需要 60 秒才会清除。"
