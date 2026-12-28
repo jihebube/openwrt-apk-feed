@@ -7,7 +7,7 @@ on:
         description: "Space separated NEW package names to build and merge into the existing Pages feed"
         type: string
         required: true
-        default: "cpulimit gowebdav natter filebrowser lucky gost bitsrunlogin-go cdnspeedtest luci-app-cpulimit luci-app-gowebdav luci-app-natter luci-app-filebrowser-go luci-app-lucky luci-app-gost luci-app-bitsrunlogin-go luci-app-cloudflarespeedtest"
+        default: "mnh ddnsto xunyou verysync luci-app-mnh luci-app-ddnsto luci-app-xunyou luci-app-verysync"
 
 permissions:
   contents: read
