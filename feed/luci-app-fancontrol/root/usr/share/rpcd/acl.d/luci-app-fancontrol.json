@@ -1,0 +1,22 @@
+{
+	"luci-app-fancontrol": {
+		"description": "Grant access to Fan Control",
+		"read": {
+			"uci": [ "fancontrol" ],
+			"ubus": {
+				"service": [ "list" ]
+			},
+			"file": {
+				"/var/run/fancontrol.status": [ "read" ],
+				"/sys/class/thermal": [ "list" ],
+				"/sys/class/thermal/*": [ "list", "read" ],
+				"/sys/class/hwmon": [ "list" ],
+				"/sys/class/hwmon/*": [ "list", "read" ],
+				"/sys/devices/*": [ "list", "read" ]
+			}
+		},
+		"write": {
+			"uci": [ "fancontrol" ]
+		}
+	}
+}
