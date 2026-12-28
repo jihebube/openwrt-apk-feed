@@ -7,7 +7,7 @@ on:
         description: "Space separated NEW package names to build and merge into the existing Pages feed"
         type: string
         required: true
-        default: "luci-app-hermes luci-app-hijpass luci-app-onekeyap luci-app-qosmate luci-app-squid-adv luci-app-suselogin luci-app-switch-lan-play luci-app-switchtools luci-app-tailscale luci-app-tencentcloud-cos luci-app-tn-lldpd luci-app-tn-netports luci-app-usb-printer luci-app-vantage-updater luci-app-xwan"
+        default: "powersupply luci-app-powersupply luci-app-chongyoung luci-app-chongyoung2.0 luci-app-ssr-mudb-server luci-app-docker luci-app-podman luci-app-openthread"
 
 permissions:
   contents: read
