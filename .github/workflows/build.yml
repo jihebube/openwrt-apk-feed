@@ -7,7 +7,7 @@ on:
         description: "Space separated NEW package names to build and merge into the existing Pages feed"
         type: string
         required: true
-        default: "luci-app-arcadia luci-app-casx luci-app-chinesesubfinder luci-app-crossdesk luci-app-demon luci-app-dockergo luci-app-emby luci-app-istorego luci-app-lanraragi luci-app-mfun luci-app-nastools luci-app-nextcloud luci-app-penpot luci-app-photoprism luci-app-runmynas luci-app-sweetreader luci-app-tasks luci-app-ubuntu luci-app-ubuntu2 luci-app-unifi luci-app-xclient"
+        default: "luci-app-arcadia luci-app-casx luci-app-chinesesubfinder luci-app-crossdesk luci-app-demon luci-app-dockergo luci-app-emby luci-app-istorego luci-app-lanraragi luci-app-mfun luci-app-nastools luci-app-nextcloud luci-app-penpot luci-app-photoprism luci-app-runmynas luci-app-tasks luci-app-ubuntu luci-app-ubuntu2 luci-app-unifi luci-app-xclient"
 
 permissions:
   contents: read
