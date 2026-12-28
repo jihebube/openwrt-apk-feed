@@ -30,9 +30,9 @@ the opkg era, built and signed automatically by GitHub Actions.
 
 公钥同时放在仓库的 `keys/jihe-feed.pem`，签名私钥只存在于 GitHub Actions 的加密 secret 中，不进仓库。
 
-## 已发布（2026-12-29，Pages 地址 `/25.12/x86_64/packages.adb`，索引约 110KB）
+## 已发布（2026-12-29，Pages 地址 `/25.12/x86_64/packages.adb`，索引约 115KB）
 
-当前 `packages.adb` 含 **306 个主包（250 个 luci-app 插件 + 56 个库/核心/变体组件）+ 476 个多语言 i18n 包 = 782 个 apk 文件**：
+当前 `packages.adb` 含 **331 个主包（263 个 luci-app 插件 + 68 个库/核心/变体组件）+ 512 个多语言 i18n 包 = 843 个 apk 文件**：
 
 代理 / 网络：
 - luci-app-passwall2（26.12.1-r217；默认只带 xray-core / sing-box 基础核心，可选 Haproxy/SS/SSR/V2ray-Plugin/Simple-Obfs 默认关闭）
@@ -59,6 +59,7 @@ the opkg era, built and signed automatically by GitHub Actions.
 - 第 18 批（增量发布，2026-12-29）：arcadia、casx、chinesesubfinder、crossdesk、demon、dockergo、emby、istorego、lanraragi、mfun、nastools、nextcloud、penpot、photoprism、runmynas、tasks、ubuntu、ubuntu2、unifi、xclient（20/20 发布；`luci-app-sweetreader` 因 SDK feeds install 找不到包被移出本批）
 - 第 19 批（增量发布，2026-12-29）：核心 `fancontrol、modeminfo、modemband、autoupdate、cellled、linkback、momo、portalbitrate` + 插件 `luci-app-fancontrol、modeminfo、modemband、autoupdate、cellled、linkback、momo、portalbitrate、mmconfig`（17 项发布；`atinout` 因 CI 下载 GitHub 归档失败已移除，`cpufreq` 未生成包）
 - 第 20 批（增量发布，2026-12-29）：`cups、ifb-shaper、internet-detector、iolinesd、mentohust、pingcontrol、profiletime、report、smart-reboot、wrtbwmon` 10 个核心 + 对应 10 个 luci-app 插件（20/20 发布，cups 额外带多个变体包）
+- 第 21 批（增量发布，2026-12-29）：`floatip、qiyougamebooster、routelinkd、safeshield、shunt、ssw、telegrambot、thermal-guard、watchdog、xl2tpd-ext、unishare、luci-theme-shadcnui` 核心/主题 + 对应 13 个插件（25/25 发布；`quarkopen` 因 GitHub 归档下载失败被移除）
 
 DNS / 下载 / 服务 / NAS：
 - luci-app-smartdns + luci-app-mosdns + mosdns 5.3.4-r23 + geo2txt 1.0.1-r2
@@ -71,7 +72,7 @@ DNS / 下载 / 服务 / NAS：
 - luci-app-diskman
 
 验证方式（临时 key + repositories-file，不改路由器正式配置，25.12.7 路由器）：
-- 自建源已正式挂到路由器：公钥 `/etc/apk/keys/jihe-feed.pem` + customfeeds 已加；Pages 最新为 306 主包 / 782 apk（路由器下次 `apk update` 生效）
+- 自建源已正式挂到路由器：公钥 `/etc/apk/keys/jihe-feed.pem` + customfeeds 已加；Pages 最新为 331 主包 / 843 apk（路由器下次 `apk update` 生效）
 - 各新增包 `apk search` 可见；`apk add --simulate` 对部分包验证通过（例如 cloudflared-next、openlist2、zerotier、homeproxy、syncthing、frpc、smartdns、mosdns、transmission-web-control）；部分包因路由器已预装/官方更高版本或自定义内核 kmod 版本差异，模拟表现与全新官方 25.12.7 系统不同（见下）。
 
 ## 已知问题 / 待处理
@@ -79,8 +80,8 @@ DNS / 下载 / 服务 / NAS：
 - **luci-app-openclash**：依赖 ruby → 需要先编 rustc 1.96（host，含 LLVM），首次 CI 冷构建超过 100 分钟，尚未纳入；
   需要缓存构建产物或专用长任务镜像。
 - **内核 kmod 版本差异**：本仓库 Compile 环境是官方 SDK 的 6.12.122 内核，kmod 依赖走官方 kmods 源；使用者路由器的内核若为自编译配置（内核包版本哈希不同），依赖 kmod 的插件可能提示 kernel 版本冲突。标准官方 25.12.7 不受影响。
-- 重复包/官方源重合：已从自建清单移除 luci-app-frpc / luci-app-transmission / luci-app-tailscale-community / luci-app-frps / luci-app-samba4 / luci-app-adguardhome / luci-app-mymind（上游 my-mind.js 内嵌 Google API Key 触发 GitHub secret scanning）；目前 306 主包里 250 个 luci-app 插件（约 577 总量的 43.3%，有源 463 中约 54.0%）。
-- 当前继续按“核心依赖+插件”组合补：`luci-app-sweetreader` 因 SDK feeds install 识别不到包名已跳过（目录已删）；`atinout` 因 GitHub 归档在 CI 下载失败已移除；`cpufreq` 未生成包；taskd 等库已上线可解锁更多 Docker 类应用。
+- 重复包/官方源重合：已从自建清单移除 luci-app-frpc / luci-app-transmission / luci-app-tailscale-community / luci-app-frps / luci-app-samba4 / luci-app-adguardhome / luci-app-mymind（上游 my-mind.js 内嵌 Google API Key 触发 GitHub secret scanning）；目前 331 主包里 263 个 luci-app 插件（约 577 总量的 45.6%，有源 463 中约 56.8%）。
+- 当前继续按“核心依赖+插件”组合补：`luci-app-sweetreader` 因 SDK feeds install 识别不到包名已跳过（目录已删）；`atinout`、`quarkopen` 因 GitHub 归档在 CI 下载失败已移除；`cpufreq` 未生成包；taskd 等库已上线可解锁更多 Docker 类应用。
 - 构建方式：已改为**增量工作流**（从 Pages 同步现有 590+ apk → 只编新包 → 合并 → root 容器 apk mkndx 重签索引）；批 12-14 各约 1.5-2 小时，批 15 约 1 小时，批 16 约 2 小时。旧的全量冷构建单次会到 5h+，已弃用。
 
 ## 构建与发布
