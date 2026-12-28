@@ -7,7 +7,7 @@ on:
         description: "Space separated NEW package names to build and merge into the existing Pages feed"
         type: string
         required: true
-        default: "luci-app-alpha-config luci-app-ap-switch luci-app-autoreboot luci-app-autorepeater luci-app-autoshell luci-app-cd8021x luci-app-cf-optimizer luci-app-chatgpt-web luci-app-conntrack luci-app-control-timewol luci-app-cpu-perf luci-app-cpu-status luci-app-crontab-wizard luci-app-disks-info luci-app-dogcom luci-app-dufs luci-app-ghfu luci-app-iconhub luci-app-interfaces-statistics luci-app-kucat-config luci-app-mac luci-app-pingpacket luci-app-poweroff luci-app-public-ip-monitor luci-app-syncdial"
+        default: "luci-app-appflow luci-app-authshield luci-app-autoipsetadder luci-app-beardropper luci-app-bridge luci-app-broadbandacc luci-app-campusnet luci-app-cellularstatus luci-app-control-webrestriction luci-app-control-weburl luci-app-devgate luci-app-device-gateway luci-app-domain-proxy luci-app-fchomo luci-app-gpioled luci-app-guest-wifi-js luci-app-lite-watchdog luci-app-modem-manager-next luci-app-nodogsplash luci-app-oui luci-app-overview-manager luci-app-packet-capture luci-app-parentcontrol luci-app-redsocks luci-app-tencentddns"
 
 permissions:
   contents: read
