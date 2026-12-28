@@ -30,9 +30,9 @@ the opkg era, built and signed automatically by GitHub Actions.
 
 公钥同时放在仓库的 `keys/jihe-feed.pem`，签名私钥只存在于 GitHub Actions 的加密 secret 中，不进仓库。
 
-## 已发布（2026-12-28，Pages 地址 `/25.12/x86_64/packages.adb`，索引约 76KB）
+## 已发布（2026-12-28，Pages 地址 `/25.12/x86_64/packages.adb`，索引约 81KB）
 
-当前 `packages.adb` 含 **182 个主包（170 个 luci-app 插件 + 12 个核心/组件）+ 379 个多语言 i18n 包 = 561 个 apk 文件**：
+当前 `packages.adb` 含 **197 个主包（185 个 luci-app 插件 + 12 个核心/组件）+ 393 个多语言 i18n 包 = 590 个 apk 文件**：
 
 代理 / 网络：
 - luci-app-passwall2（26.12.1-r217；默认只带 xray-core / sing-box 基础核心，可选 Haproxy/SS/SSR/V2ray-Plugin/Simple-Obfs 默认关闭）
@@ -52,6 +52,7 @@ the opkg era, built and signed automatically by GitHub Actions.
 - 第 12 批（增量发布）：alpha-config、ap-switch、autoreboot、autorepeater、autoshell、cd8021x、cf-optimizer、chatgpt-web、conntrack、control-timewol、cpu-perf、cpu-status、crontab-wizard、disks-info、dogcom、dufs、ghfu、iconhub、interfaces-statistics、kucat-config、mac、pingpacket、poweroff、public-ip-monitor、syncdial
 - 第 13 批（增量发布）：appflow、authshield、autoipsetadder、beardropper、bridge、broadbandacc、campusnet、cellularstatus、control-webrestriction、control-weburl、devgate、device-gateway、domain-proxy、fchomo、gpioled、guest-wifi-js、lite-watchdog、modem-manager-next、nodogsplash、oui、overview-manager、packet-capture、parentcontrol、redsocks、tencentddns
 - 第 14 批（增量发布）：apfree-wifidog、cpu-status-mini、cqustdotnet、dlna-player、droidmodem、droidnet、footstrap-files、gpsysupgrade、harbor-file-pro、maofan、miniproxy、music-remote-center、nvr、ota、packagesync、picoclaw-ng、poweroffdevice、qos-emong、qosify、rmm-dashboard、sfp-info、smartvpn、sms-tool-js、webviewdev（`luci-app-powersupply` 因缺少 `powersupply` 核心包被 SDK 跳过，未发布）
+- 第 15 批（增量发布）：hermes、hijpass、onekeyap、qosmate、squid-adv、suselogin、switch-lan-play、switchtools、tailscale、tencentcloud-cos、tn-lldpd、tn-netports、usb-printer、vantage-updater、xwan
 
 DNS / 下载 / 服务 / NAS：
 - luci-app-smartdns + luci-app-mosdns + mosdns 5.3.4-r23 + geo2txt 1.0.1-r2
@@ -64,7 +65,7 @@ DNS / 下载 / 服务 / NAS：
 - luci-app-diskman
 
 验证方式（临时 key + repositories-file，不改路由器正式配置，25.12.7 路由器）：
-- 自建源已正式挂到路由器：公钥 `/etc/apk/keys/jihe-feed.pem` + customfeeds 已加，`apk update` 合并索引 12165 个包；`apk search` 可见 170 个插件
+- 自建源已正式挂到路由器：公钥 `/etc/apk/keys/jihe-feed.pem` + customfeeds 已加，`apk update` 合并索引 12194 个包；`apk search` 可见 185 个插件
 - 各新增包 `apk search` 可见；`apk add --simulate` 对部分包验证通过（例如 cloudflared-next、openlist2、zerotier、homeproxy、syncthing、frpc、smartdns、mosdns、transmission-web-control）；部分包因路由器已预装/官方更高版本或自定义内核 kmod 版本差异，模拟表现与全新官方 25.12.7 系统不同（见下）。
 
 ## 已知问题 / 待处理
@@ -72,8 +73,8 @@ DNS / 下载 / 服务 / NAS：
 - **luci-app-openclash**：依赖 ruby → 需要先编 rustc 1.96（host，含 LLVM），首次 CI 冷构建超过 100 分钟，尚未纳入；
   需要缓存构建产物或专用长任务镜像。
 - **内核 kmod 版本差异**：本仓库 Compile 环境是官方 SDK 的 6.12.122 内核，kmod 依赖走官方 kmods 源；使用者路由器的内核若为自编译配置（内核包版本哈希不同），依赖 kmod 的插件可能提示 kernel 版本冲突。标准官方 25.12.7 不受影响。
-- 重复包/官方源重合：已从自建清单移除 luci-app-frpc / luci-app-transmission / luci-app-tailscale-community / luci-app-frps / luci-app-samba4 / luci-app-adguardhome；目前 182 主包里 170 个 luci-app 插件（约 577 总量的 29.5%，有源 463 中约 36.7%）。
-- 构建方式：已改为**增量工作流**（从 Pages 同步现有 457+ apk → 只编新包 → 合并 → root 容器 apk mkndx 重签索引）；批 12 增量 run 52224430804 成功约 2 小时；批 13 run 52252002817 成功约 1.5 小时；批 14 run 52266471850 成功约 2 小时。旧的全量冷构建单次会到 5h+，已弃用。
+- 重复包/官方源重合：已从自建清单移除 luci-app-frpc / luci-app-transmission / luci-app-tailscale-community / luci-app-frps / luci-app-samba4 / luci-app-adguardhome；目前 197 主包里 185 个 luci-app 插件（约 577 总量的 32.1%，有源 463 中约 39.9%）。
+- 构建方式：已改为**增量工作流**（从 Pages 同步现有 457+ apk → 只编新包 → 合并 → root 容器 apk mkndx 重签索引）；批 12-14 各约 1.5-2 小时，批 15 约 1 小时。旧的全量冷构建单次会到 5h+，已弃用。
 
 ## 构建与发布
 
