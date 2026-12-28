@@ -7,7 +7,7 @@ on:
         description: "Space separated NEW package names to build and merge into the existing Pages feed"
         type: string
         required: true
-        default: "cpufreq fancontrol modeminfo modemband autoupdate cellled linkback momo portalbitrate luci-app-cpufreq luci-app-fancontrol luci-app-modeminfo luci-app-modemband luci-app-autoupdate luci-app-cellled luci-app-linkback luci-app-momo luci-app-portalbitrate luci-app-mmconfig"
+        default: "cups ifb-shaper internet-detector iolinesd mentohust pingcontrol profiletime report smart-reboot wrtbwmon luci-app-cupsd luci-app-ifb-shaper luci-app-internet-detector luci-app-iolines luci-app-mentohust luci-app-pingcontrol luci-app-profiletime luci-app-report luci-app-smart-reboot luci-app-wrtbwmon"
 
 permissions:
   contents: read
