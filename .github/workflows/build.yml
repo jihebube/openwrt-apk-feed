@@ -7,7 +7,7 @@ on:
         description: "Space separated NEW package names to build and merge into the existing Pages feed"
         type: string
         required: true
-        default: "cups ifb-shaper internet-detector iolinesd mentohust pingcontrol profiletime report smart-reboot wrtbwmon luci-app-cupsd luci-app-ifb-shaper luci-app-internet-detector luci-app-iolines luci-app-mentohust luci-app-pingcontrol luci-app-profiletime luci-app-report luci-app-smart-reboot luci-app-wrtbwmon"
+        default: "floatip quarkopen qiyougamebooster routelinkd safeshield shunt ssw telegrambot thermal-guard watchdog xl2tpd-ext unishare luci-theme-shadcnui luci-app-floatip luci-app-quarkopen luci-app-qiyougamebooster luci-app-routelink luci-app-safeshield luci-app-smartsafehub luci-app-shunt luci-app-ssw luci-app-telegrambot luci-app-thermal-guard luci-app-watchdog luci-app-xl2tpd luci-app-unishare luci-app-shadcnui-config"
 
 permissions:
   contents: read
