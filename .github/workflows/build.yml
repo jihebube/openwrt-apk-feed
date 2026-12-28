@@ -72,7 +72,7 @@ jobs:
           mkdir -p -m 755 .sdkwork
           printf '%s' "$APK_PRIVATE_KEY" > .sdkwork/private-key.pem
           chmod 644 .sdkwork/private-key.pem
-          docker run --rm \
+          docker run --rm --user 0:0 \
             -v "$PWD/site/25.12/x86_64:/feedfiles" \
             -v "$PWD/scripts:/scripts:ro" \
             -v "$PWD/.sdkwork:/work:ro" \

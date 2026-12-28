@@ -1,8 +1,12 @@
 #!/bin/bash
 set -euo pipefail
-# Running inside ghcr.io/openwrt/sdk:x86_64-25.12.7 with SDK downloaded via setup.sh in cwd
-bash setup.sh
-ROOT="$(pwd)"
+# Running inside ghcr.io/openwrt/sdk:x86_64-25.12.7; base image already contains host apk + scripts.
+cd /builder
+if [ ! -x /builder/staging_dir/host/bin/apk ]; then
+  bash setup.sh
+fi
+ROOT=/builder
+echo "reindex: root=$ROOT pwd=$(pwd) apk=$("$ROOT/staging_dir/host/bin/apk" --version 2>&1 | head -1)"
 cd /feedfiles
 ls ./*.apk >/dev/null
 "$ROOT/staging_dir/host/bin/apk" mkndx \
