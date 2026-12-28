@@ -7,7 +7,7 @@ on:
         description: "Space separated NEW package names to build and merge into the existing Pages feed"
         type: string
         required: true
-        default: "powersupply luci-app-powersupply luci-app-chongyoung luci-app-chongyoung2.0 luci-app-ssr-mudb-server luci-app-docker luci-app-podman luci-app-openthread"
+        default: "luci-lib-taskd luci-lib-xterm taskd luci-lib-iform luci-lib-linkeaseauth luci-app-ap-modem luci-app-multiaccountdial luci-app-shortcutmenu luci-app-wan-mac luci-app-mymind luci-app-linkeasefull-embed luci-app-forcedata luci-app-agent2api luci-app-codeserver luci-app-gogs luci-app-heimdall luci-app-homeassistant luci-app-jackett luci-app-jellyfin luci-app-memos luci-app-navidrome luci-app-owntone luci-app-vaultwarden luci-app-wxedge luci-app-xunlei"
 
 permissions:
   contents: read
