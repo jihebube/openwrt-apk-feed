@@ -1,0 +1,45 @@
+{
+  "luci-app-rmm-dashboard": {
+    "description": "Router dashboard and client display names",
+    "read": {
+      "ubus": {
+        "system": [
+          "board",
+          "info"
+        ],
+        "network.interface": [
+          "dump"
+        ],
+        "network.device": [
+          "status"
+        ],
+        "service": [
+          "list"
+        ],
+        "iwinfo": [
+          "devices",
+          "info",
+          "assoclist"
+        ],
+        "luci-rpc": [
+          "getDHCPLeases"
+        ],
+        "rmm.dashboard": [
+          "agent_status",
+          "clients",
+          "vendors"
+        ],
+        "network.rrdns": [
+          "lookup"
+        ]
+      }
+    },
+    "write": {
+      "ubus": {
+        "rmm.dashboard": [
+          "set_name"
+        ]
+      }
+    }
+  }
+}
