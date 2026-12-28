@@ -7,7 +7,7 @@ on:
         description: "Space separated NEW package names to build and merge into the existing Pages feed"
         type: string
         required: true
-        default: "floatip quarkopen qiyougamebooster routelinkd safeshield shunt ssw telegrambot thermal-guard watchdog xl2tpd-ext unishare luci-theme-shadcnui luci-app-floatip luci-app-quarkopen luci-app-qiyougamebooster luci-app-routelink luci-app-safeshield luci-app-smartsafehub luci-app-shunt luci-app-ssw luci-app-telegrambot luci-app-thermal-guard luci-app-watchdog luci-app-xl2tpd luci-app-unishare luci-app-shadcnui-config"
+        default: "floatip qiyougamebooster routelinkd safeshield shunt ssw telegrambot thermal-guard watchdog xl2tpd-ext unishare luci-theme-shadcnui luci-app-floatip luci-app-qiyougamebooster luci-app-routelink luci-app-safeshield luci-app-smartsafehub luci-app-shunt luci-app-ssw luci-app-telegrambot luci-app-thermal-guard luci-app-watchdog luci-app-xl2tpd luci-app-unishare luci-app-shadcnui-config"
 
 permissions:
   contents: read
