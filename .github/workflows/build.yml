@@ -7,7 +7,7 @@ on:
         description: "Space separated NEW package names to build and merge into the existing Pages feed"
         type: string
         required: true
-        default: "luci-lib-taskd luci-lib-xterm taskd luci-lib-iform luci-lib-linkeaseauth luci-app-ap-modem luci-app-multiaccountdial luci-app-shortcutmenu luci-app-wan-mac luci-app-mymind luci-app-linkeasefull-embed luci-app-forcedata luci-app-agent2api luci-app-codeserver luci-app-gogs luci-app-heimdall luci-app-homeassistant luci-app-jackett luci-app-jellyfin luci-app-memos luci-app-navidrome luci-app-owntone luci-app-vaultwarden luci-app-wxedge luci-app-xunlei"
+        default: "luci-app-shortcutmenu"
 
 permissions:
   contents: read
@@ -40,6 +40,8 @@ jobs:
               xargs -r -P 8 -I{} bash -c 'curl -fsSL --retry 3 --retry-delay 2 --max-time 180 "$BASE/{}" -o "site/25.12/x86_64/{}" || { echo "WARN skip {}"; rm -f "site/25.12/x86_64/{}"; }'
           fi
           echo "existing apks: $(ls site/25.12/x86_64/*.apk 2>/dev/null | wc -l)"
+          # security cleanup: never republish packages that embed upstream Google API keys flagged by GitHub secret scanning
+          rm -f site/25.12/x86_64/*mymind*
 
       - name: Build NEW packages with OpenWrt SDK
         uses: openwrt/gh-action-sdk@v11
