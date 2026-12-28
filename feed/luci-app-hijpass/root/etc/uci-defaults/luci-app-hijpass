@@ -1,0 +1,3 @@
+#!/bin/sh
+# OpenWrt 安装时执行；成功后由 uci-defaults 删除此入口，迁移版本记录在 UCI 中。
+exec /usr/lib/hijpass/install/setup.sh

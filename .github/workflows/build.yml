@@ -7,7 +7,7 @@ on:
         description: "Space separated NEW package names to build and merge into the existing Pages feed"
         type: string
         required: true
-        default: "luci-app-apfree-wifidog luci-app-cpu-status-mini luci-app-cqustdotnet luci-app-dlna-player luci-app-droidmodem luci-app-droidnet luci-app-footstrap-files luci-app-gpsysupgrade luci-app-harbor-file-pro luci-app-maofan luci-app-miniproxy luci-app-music-remote-center luci-app-nvr luci-app-ota luci-app-packagesync luci-app-picoclaw-ng luci-app-poweroffdevice luci-app-powersupply luci-app-qos-emong luci-app-qosify luci-app-rmm-dashboard luci-app-sfp-info luci-app-smartvpn luci-app-sms-tool-js luci-app-webviewdev"
+        default: "luci-app-hermes luci-app-hijpass luci-app-onekeyap luci-app-qosmate luci-app-squid-adv luci-app-suselogin luci-app-switch-lan-play luci-app-switchtools luci-app-tailscale luci-app-tencentcloud-cos luci-app-tn-lldpd luci-app-tn-netports luci-app-usb-printer luci-app-vantage-updater luci-app-xwan"
 
 permissions:
   contents: read
