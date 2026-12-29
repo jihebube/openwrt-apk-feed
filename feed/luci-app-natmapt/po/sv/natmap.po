@@ -1,0 +1,529 @@
+msgid ""
+msgstr ""
+"Language: sv\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: htdocs/luci-static/resources/view/natmap/config.js:512
+msgid "%s set 0 will rewrite client listen port"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/log.js:64
+msgid "-- Please choose --"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:590
+#: htdocs/luci-static/resources/view/natmap/config.js:622
+msgid "<code># All external tokens required</code> Field"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:627
+msgid "A Record"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:633
+msgid "AAAA Record"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/status/include/72_natmap.js:46
+msgid "Active NATMap Portmap"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:394
+msgid "Allocation ports randomly instead of sequentially."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:156
+#: htdocs/luci-static/resources/view/natmap/config.js:162
+msgid "Available server <a href=\"%s\" target=\"_blank\">references</a>"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:379
+msgid "Bind port"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:151
+msgid "Boot delay"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:682
+#: htdocs/luci-static/resources/view/natmap/config.js:692
+msgid "Can refer to RFC8552"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:270
+msgid "Check"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:269
+msgid "Check NAT Behavior"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/log.js:97
+msgid "Collecting data..."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:334
+msgid "Comment"
+msgstr ""
+
+#: root/usr/share/luci/menu.d/luci-app-natmap.json:14
+msgid "Configuration"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:655
+msgid "Content"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:308
+#: htdocs/luci-static/resources/view/natmap/config.js:762
+msgid "Custom Script"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:307
+#: htdocs/luci-static/resources/view/natmap/config.js:608
+msgid "DDNS Scripts"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:155
+#: htdocs/luci-static/resources/view/natmap/config.js:161
+#: htdocs/luci-static/resources/view/natmap/config.js:167
+#: htdocs/luci-static/resources/view/natmap/config.js:171
+#: htdocs/luci-static/resources/view/natmap/config.js:173
+#: htdocs/luci-static/resources/view/natmap/config.js:178
+#: htdocs/luci-static/resources/view/natmap/config.js:183
+#: htdocs/luci-static/resources/view/natmap/config.js:444
+msgid "Default"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:152
+msgid "Delay in seconds before starting the service."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:604
+msgid "EnDDNS"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:572
+msgid "EnNotify"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:147
+#: htdocs/luci-static/resources/view/natmap/config.js:310
+msgid "Enable"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:294
+msgid "Expand/Collapse result"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:388
+#: htdocs/luci-static/resources/view/natmap/config.js:466
+msgid "Expecting: %s"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:558
+msgid "External IP"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:565
+msgid "External Port"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:627
+#: htdocs/luci-static/resources/view/natmap/config.js:633
+#: htdocs/luci-static/resources/view/natmap/config.js:650
+#: htdocs/luci-static/resources/view/natmap/config.js:677
+#: htdocs/luci-static/resources/view/natmap/config.js:735
+msgid "FQDN"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:417
+msgid "Firewall DNAT"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:327
+#: htdocs/luci-static/resources/view/natmap/config.js:443
+msgid "For TCP mode"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:319
+msgid "For UDP mode"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:305
+msgid "Forward Settings"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:416
+msgid "Forward method"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:399
+msgid "Forward mode"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:457
+msgid "Forward target"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:489
+#: htdocs/luci-static/resources/view/natmap/config.js:512
+msgid "Forward target port"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:451
+msgid "Forward timeout"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:171
+#: htdocs/luci-static/resources/view/natmap/config.js:331
+msgid "Fwmark value"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:304
+msgid "General Settings"
+msgstr ""
+
+#: root/usr/share/rpcd/acl.d/luci-app-natmap.json:3
+msgid "Grant access to LuCI app natmap"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:167
+msgid "HTTP keep-alive"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:327
+msgid "HTTP server"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:722
+msgid "HTTPS Record"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:348
+msgid "IPv4"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:349
+msgid "IPv6"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:381
+msgid ""
+"If you enable <b>Notify Scripts</b>, you will be bombarded with messages"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/status/include/72_natmap.js:61
+msgid "Inner Addr"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/status/include/72_natmap.js:62
+msgid "Inner Port"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:373
+msgid "Interface"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:315
+msgid "Keep-alive interval"
+msgstr ""
+
+#: root/usr/share/luci/menu.d/luci-app-natmap.json:22
+msgid "Log"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/log.js:58
+msgid "Logs"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:331
+msgid "Mark fwmark for STUN/HTTP outbound traffic"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:437
+msgid "NAT loopback"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:188
+msgid "NATBehavior-Test port open on"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:133
+#: htdocs/luci-static/resources/view/natmap/log.js:58
+#: root/usr/share/luci/menu.d/luci-app-natmap.json:3
+msgid "NATMap"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/status/include/72_natmap.js:59
+msgid "Name"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:413
+#: htdocs/luci-static/resources/view/natmap/config.js:486
+#: htdocs/luci-static/resources/view/natmap/config.js:509
+msgid "No"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/log.js:87
+msgid "No logs available."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:388
+msgid "Non-0 port"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:380
+msgid ""
+"Note: After using <code>portrange</code>, the public ports will be opened in "
+"rotation</br>"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:306
+#: htdocs/luci-static/resources/view/natmap/config.js:576
+msgid "Notify Scripts"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/status/include/72_natmap.js:63
+msgid "Outer Addr"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/status/include/72_natmap.js:64
+msgid "Outer Port"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:553
+msgid "Password"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:188
+msgid ""
+"Please check <a href=\"%s\"><b>Firewall Rules</b></a> to avoid port "
+"conflicts.</br>"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/log.js:84
+msgid "Please select an instance to view logs."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:451
+msgid "Port forwarding session idle timeout in seconds"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:708
+#: htdocs/luci-static/resources/view/natmap/config.js:755
+msgid "Priority"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:595
+msgid "Private API Domain"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:336
+#: htdocs/luci-static/resources/view/natmap/config.js:692
+#: htdocs/luci-static/resources/view/status/include/72_natmap.js:60
+msgid "Protocol"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:393
+msgid "Randomly allocation ports"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:519
+msgid "Refresh Scripts"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:512
+msgid "Refresh client"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/log.js:110
+msgid "Refresh every %s seconds."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:138
+#: htdocs/luci-static/resources/view/natmap/config.js:139
+msgid "Reload"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:346
+msgid "Restrict to address family"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:662
+msgid "SRV Record"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:183
+#: htdocs/luci-static/resources/view/natmap/config.js:319
+msgid "STUN check cycle (once every n intervals)"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:323
+msgid "STUN server"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:155
+#: htdocs/luci-static/resources/view/natmap/config.js:161
+#: htdocs/luci-static/resources/view/natmap/config.js:167
+msgid "Server"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:682
+msgid "Service"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:489
+msgid "Set 0 will follow Public port"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/log.js:70
+msgid "Stopped"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:748
+msgid "SvcParams"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:173
+#: htdocs/luci-static/resources/view/natmap/config.js:693
+msgid "TCP"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:443
+msgid "TCP Congestion control"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:155
+msgid "TCP STUN"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:695
+msgid "TLS"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:639
+msgid "TXT Record"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:702
+#: htdocs/luci-static/resources/view/natmap/config.js:740
+msgid "Target"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:600
+msgid "Text content"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:416
+#: htdocs/luci-static/resources/view/natmap/config.js:432
+msgid "The DNAT method not support under IPv6"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:587
+#: htdocs/luci-static/resources/view/natmap/config.js:619
+msgid ""
+"The KEY required by the script above. See <a href=\"%s\" "
+"target=\"_blank\">%s</a> for the format of KEY required by each script. Add "
+"multiple entries here in KEY=VAL shell variable format to supply multiple "
+"KEY variables."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:466
+msgid "The hostname not support under DNAT mode"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/status/include/72_natmap.js:83
+msgid "There are no active portmap"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:365
+#: htdocs/luci-static/resources/view/natmap/config.js:459
+msgid "This device default Lan"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:366
+#: htdocs/luci-static/resources/view/natmap/config.js:460
+msgid "This device default Wan"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:202
+#: htdocs/luci-static/resources/view/natmap/config.js:211
+msgid "This port is already used"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:273
+msgid ""
+"To check NAT Behavior you need to install <a href=\"%s\"><b>stuntman-client</"
+"b></a> first"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:586
+#: htdocs/luci-static/resources/view/natmap/config.js:618
+msgid "Tokens"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:178
+#: htdocs/luci-static/resources/view/natmap/config.js:183
+#: htdocs/luci-static/resources/view/natmap/config.js:694
+msgid "UDP"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:161
+msgid "UDP STUN"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:531
+msgid "URI Scheme"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/log.js:38
+#: htdocs/luci-static/resources/view/natmap/log.js:41
+msgid "Unable to read logs: %s"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:548
+msgid "Username"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:418
+msgid "Via natmap"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:540
+msgid "Web UI Port"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:715
+msgid "Weight"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:696
+msgid "WireGuard"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:163
+msgid ""
+"https://github.com/muink/rfc5780-stun-server/blob/master/valid_hosts_rfc5780."
+"txt"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:157
+msgid ""
+"https://github.com/muink/rfc5780-stun-server/blob/master/"
+"valid_hosts_rfc5780_tcp.txt"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:173
+#: htdocs/luci-static/resources/view/natmap/config.js:178
+msgid "keep-alive interval (seconds)"
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:190
+msgid "luci check may not detect all conflicts."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:767
+msgid "⭮"
+msgstr ""
