@@ -7,7 +7,7 @@ on:
         description: "Space separated NEW package names to build and merge into the existing Pages feed"
         type: string
         required: true
-        default: "filebrowser-q luci-app-filebrowser-q"
+        default: "sqm-autorate"
 
 permissions:
   contents: read
