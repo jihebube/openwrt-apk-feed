@@ -1,0 +1,72 @@
+name: Publish prebuilt packages
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    name: Merge prebuilt apks into Pages feed
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Sync existing feed from Pages
+        run: |
+          set -euo pipefail
+          mkdir -p site/25.12/x86_64 site/keys
+          BASE="https://jihebube.github.io/openwrt-apk-feed/25.12/x86_64"
+          export BASE
+          if curl -fsSL --retry 3 --retry-delay 2 --max-time 60 "$BASE/SHA256SUMS" -o /tmp/old-sha; then
+            grep '\.apk$' /tmp/old-sha | awk '{print $2}' | \
+              xargs -r -P 8 -I{} bash -c 'curl -fsSL --retry 3 --retry-delay 2 --max-time 180 "$BASE/{}" -o "site/25.12/x86_64/{}" || { echo "WARN skip {}"; rm -f "site/25.12/x86_64/{}"; }'
+          fi
+          echo "existing apks: $(ls site/25.12/x86_64/*.apk 2>/dev/null | wc -l)"
+
+      - name: Copy prebuilt apks
+        run: |
+          set -euo pipefail
+          cp -v prebuilt/*.apk site/25.12/x86_64/
+          cp -v keys/jihe-feed.pem site/keys/
+          echo "total apks: $(ls site/25.12/x86_64/*.apk | wc -l)"
+
+      - name: Rebuild signed index over all apks
+        env:
+          APK_PRIVATE_KEY: ${{ secrets.APK_PRIVATE_KEY }}
+        run: |
+          set -euo pipefail
+          mkdir -p -m 755 .sdkwork
+          printf '%s' "$APK_PRIVATE_KEY" > .sdkwork/private-key.pem
+          chmod 644 .sdkwork/private-key.pem
+          docker run --rm --user 0:0 \
+            -v "$PWD/site/25.12/x86_64:/feedfiles" \
+            -v "$PWD/scripts:/scripts:ro" \
+            -v "$PWD/.sdkwork:/work:ro" \
+            ghcr.io/openwrt/sdk:x86_64-25.12.7 \
+            bash /scripts/reindex.sh
+          rm -rf .sdkwork
+          (cd site/25.12/x86_64 && sha256sum *.apk packages.adb > SHA256SUMS)
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
