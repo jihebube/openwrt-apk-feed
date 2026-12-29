@@ -1,0 +1,24 @@
+name: hash-urls
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: "newline separated URLs"
+        required: true
+        default: "https://github.com/meow-rs/meow-rs/releases/download/v0.33.3/meow_0.33.3-1_x86_64.ipk\nhttps://codeload.github.com/21hkcloud/51ddns-openwrt/tar.gz/c2aaf071964ceffb419b44e96f840b9a91ce974d\nhttps://github.com/sbwml/airconnect-src/releases/download/1.12.8/AirConnect-1.12.8-src.tar.xz\nhttps://codeload.github.com/jhonathanc/ps3netsrv/tar.gz/20250803"
+jobs:
+  h:
+    runs-on: ubuntu-latest
+    steps:
+      - name: hash
+        run: |
+          echo "${{ inputs.urls }}" | while IFS= read -r u; do
+            [ -z "$u" ] && continue
+            f=$(mktemp)
+            if curl -fsSL --retry 3 --max-time 120 "$u" -o "$f"; then
+              echo "HASH $(sha256sum "$f" | cut -d' ' -f1) $(stat -c%s "$f") $u"
+            else
+              echo "FAIL $u"
+            fi
+            rm -f "$f"
+          done
