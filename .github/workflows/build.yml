@@ -7,7 +7,7 @@ on:
         description: "Space separated NEW package names to build and merge into the existing Pages feed"
         type: string
         required: true
-        default: "sqm-autorate docker-lan-bridge mise-runtime luci-app-sqm-autorate luci-app-shadowrt luci-app-mise"
+        default: "filebrowser-q luci-app-filebrowser-q"
 
 permissions:
   contents: read
