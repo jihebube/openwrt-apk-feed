@@ -7,7 +7,7 @@ on:
         description: "Space separated NEW package names to build and merge into the existing Pages feed"
         type: string
         required: true
-        default: "luci-app-device-manager luci-app-fwlive luci-app-liteportal"
+        default: "meow 51ddns-agent airconnect ps3netsrv luci-app-meow luci-app-51ddns luci-app-airconnect luci-app-ps3netsrv"
 
 permissions:
   contents: read
