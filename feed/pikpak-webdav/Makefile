@@ -47,7 +47,7 @@ define Download/sha256sum
 	FILE:=$(PKG_SOURCE).sha256
 	URL_FILE:=$(FILE)
 	URL:=$(PKG_SOURCE_URL)
-	HASH:=skip
+	HASH:=af3d6107924b67487a6c19f4f81dc6d9458130db09c65c0253987d44d53ed224
 endef
 $(eval $(call Download,sha256sum))
 
