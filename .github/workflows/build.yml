@@ -7,7 +7,7 @@ on:
         description: "Space separated NEW package names to build and merge into the existing Pages feed"
         type: string
         required: true
-        default: "sqm-autorate"
+        default: "homebox uugamebooster ghttpd virtualdog luci-app-homebox luci-app-uugamebooster luci-app-ghttpd luci-app-virtualdog"
 
 permissions:
   contents: read
