@@ -7,7 +7,7 @@ on:
         description: "Space separated NEW package names to build and merge into the existing Pages feed"
         type: string
         required: true
-        default: "pikpak-webdav sunpanel easytier-next shadowsocks-rust-ssserver-next tailscale-next clouddrive2 luci-app-pikpak-webdav luci-app-sunpanel luci-app-easytier-next luci-app-ssserver-next luci-app-tailscale-next luci-app-clouddrive2"
+        default: "pikpak-webdav sunpanel easytier-next tailscale-next clouddrive2 luci-app-pikpak-webdav luci-app-sunpanel luci-app-easytier-next luci-app-tailscale-next luci-app-clouddrive2"
 
 permissions:
   contents: read
